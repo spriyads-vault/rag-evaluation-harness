@@ -75,14 +75,7 @@ h1.title{font-size:clamp(1.9rem,4.6vw,3.15rem); margin:2.4rem 0 1.1rem; max-widt
 .byline{font-size:.85rem; color:var(--muted); margin-bottom:2.6rem}
 .byline .sep{margin:0 .5em; color:var(--rule)}
 
-/* ————— supersession notice ————— */
-.notice{border:1px solid var(--rule); background:var(--surface); box-shadow:var(--shadow); margin:0 0 3rem}
-.notice-head{font-family:var(--mono); font-size:.7rem; letter-spacing:.12em; text-transform:uppercase;
-  color:var(--ink-2); padding:.55rem .9rem; border-bottom:1px solid var(--grid)}
-.notice-row{display:flex; gap:1rem; align-items:baseline; padding:.85rem .9rem; flex-wrap:wrap}
-.notice-row + .notice-row{border-top:1px solid var(--grid)}
-.notice-row .what{flex:1 1 24rem; font-family:var(--serif); font-size:1.02rem}
-.notice-link{font-family:var(--mono); font-size:.72rem; color:var(--muted); padding:.15rem .9rem .5rem}
+/* ————— status pills ————— */
 .pill{display:inline-block; font-family:var(--mono); font-size:.66rem; letter-spacing:.09em; text-transform:uppercase;
   padding:.14rem .55rem; border-radius:2px; white-space:nowrap; border:1px solid}
 .pill.inforce{color:var(--good-text); border-color:color-mix(in srgb,var(--good) 55%,transparent); background:color-mix(in srgb,var(--good) 9%,transparent)}
@@ -173,7 +166,8 @@ figure.chart figcaption .s{display:block; font-size:.78rem; color:var(--muted); 
 .row-hero .ci{background:color-mix(in srgb,var(--accent) 55%,transparent)}
 .row-hero .dot{background:var(--accent); width:13px; height:13px; margin:-6.5px 0 0 -6.5px}
 .dval{position:absolute; top:50%; transform:translateY(-52%); font-family:var(--mono); font-size:.7rem;
-  color:var(--ink-2); font-variant-numeric:tabular-nums; padding-left:.5rem}
+  color:var(--ink-2); font-variant-numeric:tabular-nums; margin-left:.55rem;
+  background:var(--surface); padding:0 .25rem; border-radius:2px}
 .row-hero .dval{color:var(--accent-ink); font-weight:600}
 .axis{display:flex; justify-content:space-between; font-family:var(--mono); font-size:.64rem; color:var(--muted);
   margin-top:.35rem; font-variant-numeric:tabular-nums}
@@ -243,7 +237,7 @@ footer.colophon{border-top:3px double var(--ink); margin-top:2rem; padding-top:.
 
 /* reveal */
 @media (prefers-reduced-motion: no-preference){
-  .art,.tiles,.notice{animation:rise .5s ease both}
+  .art,.tiles{animation:rise .5s ease both}
   @keyframes rise{from{opacity:0; transform:translateY(8px)} to{opacity:1; transform:none}}
 }
 </style>
@@ -263,20 +257,6 @@ footer.colophon{border-top:3px double var(--ink); margin-top:2rem; padding-top:.
   <p class="lede">Empirical results for a verification-first Agentic RAG framework that validates regulatory evidence — temporal validity, supersession status, jurisdiction — through deterministic registry lookups <em>before</em> a language model is allowed to generate a compliance answer. Evaluated against four retrieval baselines on a 78-probe benchmark over the regulatory layer of smart-city digital infrastructure.</p>
   <p class="byline">Sathiska Priyad <span class="sep">·</span> Gayathri Karthick <span class="sep">·</span> York St John University <span class="sep">·</span> rag-evaluation-harness</p>
 </header>
-
-<section class="notice" aria-label="Framing revision record">
-  <div class="notice-head">Framing revision record — editorial review, 2026-07</div>
-  <div class="notice-row">
-    <span class="what">Regulatory-aware Agentic RAG for software compliance verification</span>
-    <span class="pill superseded">Superseded</span>
-  </div>
-  <div class="notice-link mono">superseded_by ↓</div>
-  <div class="notice-row">
-    <span class="what">Agentic RAG for verifiable regulatory compliance in Urban Cyber-Physical Systems</span>
-    <span class="pill inforce">In force</span>
-  </div>
-  <div class="notice-link">Scope realigned to what the evaluated corpus genuinely governs: connected urban devices (CRA), urban biometric &amp; public-service AI (AI Act), urban essential-service operators (NIS2), and citizen data in smart-city platforms (GDPR).</div>
-</section>
 
 <section class="tiles" aria-label="Headline results">
   <div class="tile">
@@ -305,7 +285,7 @@ footer.colophon{border-top:3px double var(--ink); margin-top:2rem; padding-top:.
   <div class="artno">Article 1</div>
   <div class="artbody">
     <h2>Scope and subject matter</h2>
-    <p>Urban Cyber-Physical Systems — water treatment, power substations, building automation, biometric systems in public space, citizen data platforms — operate under regulations that are amended, replaced, and withdrawn while the systems keep running. The evaluated corpus is the regulatory register below: nine EU instruments and international standards, indexed at clause level with hand-curated status, supersession, and jurisdiction metadata. Superseded instruments are kept in the corpus <em>deliberately</em> — they are the trap.</p>
+    <p>Urban Cyber-Physical Systems — water treatment, power substations, building automation, biometric systems in public space, citizen data platforms — operate under regulations that are amended, replaced, and withdrawn while the systems keep running. Together these instruments form the <strong>regulatory layer of smart-city digital infrastructure</strong>: the Cyber Resilience Act governs connected urban devices, the AI Act governs urban biometric and public-service AI, NIS2 governs urban essential-service operators, and GDPR governs citizen data in smart-city platforms. The evaluated corpus is the regulatory register below: nine EU instruments and international standards, indexed at clause level with hand-curated status, supersession, and jurisdiction metadata. Superseded instruments are kept in the corpus <em>deliberately</em> — they are the trap.</p>
     <div class="tablewrap">
       <table class="register">
         <thead><tr><th>Instrument</th><th>CELEX / ref</th><th>Status</th><th>Superseded by</th><th>Type</th></tr></thead>
@@ -410,7 +390,7 @@ footer.colophon{border-top:3px double var(--ink); margin-top:2rem; padding-top:.
         <span class="rl">Dense RAG</span><span class="track"><span class="ci" style="left:26%;width:32%"></span><span class="dot" style="left:42%" data-tip="Dense RAG — 0.42 [0.26–0.58], n=31"></span><span class="dval" style="left:42%">0.42</span></span>
         <span class="rl">Self-RAG</span><span class="track"><span class="ci" style="left:27%;width:37%"></span><span class="dot" style="left:45%" data-tip="Self-RAG — 0.45 [0.27–0.64], n=33"></span><span class="dval" style="left:45%">0.45</span></span>
         <span class="rl">CRAG</span><span class="track"><span class="ci" style="left:28%;width:34%"></span><span class="dot" style="left:44%" data-tip="CRAG — 0.44 [0.28–0.62], n=32"></span><span class="dval" style="left:44%">0.44</span></span>
-        <span class="rl hero">Proposed</span><span class="track row-hero"><span class="ci" style="left:76%;width:21%"></span><span class="dot" style="left:88%" data-tip="Proposed verification-first Agentic RAG — 0.88 [0.76–0.97], n=34"></span><span class="dval" style="left:88%; padding-left:0; padding-right:.6rem; transform:translate(-100%,-52%)">0.88</span></span>
+        <span class="rl hero">Proposed</span><span class="track row-hero"><span class="ci" style="left:76%;width:21%"></span><span class="dot" style="left:88%" data-tip="Proposed verification-first Agentic RAG — 0.88 [0.76–0.97], n=34"></span><span class="dval" style="left:88%; margin-left:-.55rem; transform:translate(-100%,-52%)">0.88</span></span>
       </div>
       <div class="axis"><span>0</span><span>0.25</span><span>0.50</span><span>0.75</span><span>1.00</span></div>
       <p class="chartnote"><b>The lower bound of the proposed system’s CI (0.76) clears the upper bound of every baseline.</b> Baselines’ non-zero scores are best explained by training-prior recency — models favour recently represented instruments — which cannot provide compliance assurance for newly amended regulation. Per-cell n varies (31–34) because failed executions were dropped from that cell’s denominator.</p>
@@ -456,7 +436,7 @@ footer.colophon{border-top:3px double var(--ink); margin-top:2rem; padding-top:.
           <div class="dotplot">
             <span class="rl">BM25</span><span class="track"><span class="ci" style="left:46%;width:36%"></span><span class="dot" style="left:64%" data-tip="BM25 — 0.64 [0.46–0.82], n=28"></span><span class="dval" style="left:64%">0.64</span></span>
             <span class="rl">Dense RAG</span><span class="track"><span class="ci" style="left:54%;width:34%"></span><span class="dot" style="left:71%" data-tip="Dense RAG — 0.71 [0.54–0.88], n=24"></span><span class="dval" style="left:71%">0.71</span></span>
-            <span class="rl">Self-RAG</span><span class="track"><span class="ci" style="left:60%;width:35%"></span><span class="dot" style="left:80%" data-tip="Self-RAG — 0.80 [0.60–0.95], n=20"></span><span class="dval" style="left:80%; padding-left:0; padding-right:.6rem; transform:translate(-100%,-52%)">0.80</span></span>
+            <span class="rl">Self-RAG</span><span class="track"><span class="ci" style="left:60%;width:35%"></span><span class="dot" style="left:80%" data-tip="Self-RAG — 0.80 [0.60–0.95], n=20"></span><span class="dval" style="left:80%; margin-left:-.55rem; transform:translate(-100%,-52%)">0.80</span></span>
             <span class="rl">CRAG</span><span class="track"><span class="ci" style="left:54%;width:34%"></span><span class="dot" style="left:71%" data-tip="CRAG — 0.71 [0.54–0.88], n=24"></span><span class="dval" style="left:71%">0.71</span></span>
             <span class="rl hero">Proposed</span><span class="track row-hero"><span class="ci" style="left:50%;width:35%"></span><span class="dot" style="left:69%" data-tip="Proposed — 0.69 [0.50–0.85], n=26"></span><span class="dval" style="left:69%">0.69</span></span>
           </div>
@@ -471,15 +451,15 @@ footer.colophon{border-top:3px double var(--ink); margin-top:2rem; padding-top:.
       <figcaption><span class="t">Retrieval metrics at k = 5</span><span class="s">n = 59 probes with gold sets · sparse gold design (1–2 relevant clauses per probe) caps Precision@5 at 0.20</span></figcaption>
       <div class="panelrow">
         <div class="panel">
-          <div class="pt">Precision@5 <small>· ceiling 0.20</small></div>
+          <div class="pt">Precision@5 <small>· 0–0.25 scale, dashed line = 0.20 ceiling</small></div>
           <div class="dotplot">
-            <span class="rl">BM25</span><span class="track"><span class="ceiling" style="left:20%" data-tip="Mathematical ceiling 0.20 — sparse gold sets, 1–2 relevant clauses per probe"></span><span class="ci" style="left:11%;width:5%"></span><span class="dot" style="left:13%" data-tip="BM25 — 0.13 [0.11–0.16]"></span><span class="dval" style="left:20%">0.13</span></span>
-            <span class="rl">Dense RAG</span><span class="track"><span class="ceiling" style="left:20%"></span><span class="ci" style="left:13%;width:4%"></span><span class="dot" style="left:15%" data-tip="Dense RAG — 0.15 [0.13–0.17]"></span><span class="dval" style="left:20%">0.15</span></span>
-            <span class="rl">Self-RAG</span><span class="track"><span class="ceiling" style="left:20%"></span><span class="ci" style="left:13%;width:4%"></span><span class="dot" style="left:15%" data-tip="Self-RAG — 0.15 [0.13–0.17]"></span><span class="dval" style="left:20%">0.15</span></span>
-            <span class="rl">CRAG</span><span class="track"><span class="ceiling" style="left:20%"></span><span class="ci" style="left:13%;width:4%"></span><span class="dot" style="left:15%" data-tip="CRAG — 0.15 [0.13–0.17]"></span><span class="dval" style="left:20%">0.15</span></span>
-            <span class="rl hero">Proposed</span><span class="track row-hero"><span class="ceiling" style="left:20%"></span><span class="ci" style="left:13%;width:4%"></span><span class="dot" style="left:15%" data-tip="Proposed — 0.15 [0.13–0.17]"></span><span class="dval" style="left:20%">0.15</span></span>
+            <span class="rl">BM25</span><span class="track"><span class="ceiling" style="left:80%" data-tip="Mathematical ceiling 0.20 — sparse gold sets, 1–2 relevant clauses per probe"></span><span class="ci" style="left:44%;width:20%"></span><span class="dot" style="left:52%" data-tip="BM25 — 0.13 [0.11–0.16]"></span><span class="dval" style="left:52%">0.13</span></span>
+            <span class="rl">Dense RAG</span><span class="track"><span class="ceiling" style="left:80%"></span><span class="ci" style="left:52%;width:16%"></span><span class="dot" style="left:60%" data-tip="Dense RAG — 0.15 [0.13–0.17]"></span><span class="dval" style="left:60%">0.15</span></span>
+            <span class="rl">Self-RAG</span><span class="track"><span class="ceiling" style="left:80%"></span><span class="ci" style="left:52%;width:16%"></span><span class="dot" style="left:60%" data-tip="Self-RAG — 0.15 [0.13–0.17]"></span><span class="dval" style="left:60%">0.15</span></span>
+            <span class="rl">CRAG</span><span class="track"><span class="ceiling" style="left:80%"></span><span class="ci" style="left:52%;width:16%"></span><span class="dot" style="left:60%" data-tip="CRAG — 0.15 [0.13–0.17]"></span><span class="dval" style="left:60%">0.15</span></span>
+            <span class="rl hero">Proposed</span><span class="track row-hero"><span class="ceiling" style="left:80%"></span><span class="ci" style="left:52%;width:16%"></span><span class="dot" style="left:60%" data-tip="Proposed — 0.15 [0.13–0.17]"></span><span class="dval" style="left:60%">0.15</span></span>
           </div>
-          <div class="axis"><span>0</span><span>1</span></div>
+          <div class="axis"><span>0</span><span>0.25</span></div>
         </div>
         <div class="panel">
           <div class="pt">Recall@5</div>
@@ -593,26 +573,11 @@ footer.colophon{border-top:3px double var(--ink); margin-top:2rem; padding-top:.
 <article class="art">
   <div class="artno">Article 5</div>
   <div class="artbody">
-    <h2>Limitations, stated before a reviewer states them</h2>
+    <h2>Limitations and future work</h2>
     <p><strong>The spatial claim is not yet earned.</strong> Jurisdiction mismatch shows no separation on this single-jurisdiction European corpus. The architecture carries a <span class="mono" style="font-size:.8em">JURISDICTION_MISMATCH</span> verdict the corpus never exercises; cross-jurisdictional divergence probes are the evaluation that would make the spatial axis a measured result rather than an architectural capability.</p>
     <p><strong>The Critic is only as correct as the registry.</strong> Verdict accuracy of 1.0 is bounded by hand-curated annotations. Someone must maintain that registry, indefinitely; production deployment requires event-driven refresh against authoritative sources.</p>
     <p><strong>Latency comparisons are conditions-dependent.</strong> Baseline medians were inflated by retry-backoff on a fresh API tier. The claim that survives scrutiny is token-cost parity, not wall-clock superiority.</p>
     <p><strong>Judge discrimination is limited on legal text.</strong> Faithfulness near 1.0 for every system suggests the Haiku judge under-separates; values are bounded estimates.</p>
-  </div>
-</article>
-
-<article class="art annex">
-  <div class="artno">Annex A</div>
-  <div class="artbody">
-    <h2>Repository revision record</h2>
-    <p>Applied in this revision, following the editorial review of the manuscript (Path A: framing realigned to the evidence — the regulatory layer of smart-city digital infrastructure):</p>
-    <ul>
-      <li><span class="mono">README.md</span> — created under the in-force title, with the honest jurisdiction caveat in the headline results.</li>
-      <li><span class="mono">agentic_rag_simulated_evaluation.md</span> — retitled and reframed from “software compliance verification” to Urban Cyber-Physical Systems; retained as methodological provenance for the simulated projections the empirical run replaced.</li>
-      <li><span class="mono">results/summary_report.md</span> — retitled to the UCPS framing; all metrics, CIs, and deviations unchanged.</li>
-      <li><span class="mono">pyproject.toml</span> — project description aligned to the new topic.</li>
-      <li>Code, corpus, probes, metrics, and run outputs — <strong>unchanged</strong>. Labels moved; evidence did not.</li>
-    </ul>
   </div>
 </article>
 

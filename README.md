@@ -1,6 +1,8 @@
 # Agentic Retrieval-Augmented Generation for Verifiable Regulatory Compliance in Urban Cyber-Physical Systems
 
-Evaluation harness for a **verification-first Agentic RAG** framework that produces auditable regulatory compliance answers for Urban Cyber-Physical Systems (UCPS) — the digital infrastructure layer of smart cities governed by the EU AI Act (urban biometric surveillance and public-service AI), GDPR (citizen data in smart-city platforms), the NIS2 Directive (urban essential-service operators), the Cyber Resilience Act (connected urban devices), and the ISO/IEC 27001 / 42001 management-system standards.
+Evaluation harness for a **verification-first Agentic RAG** framework that produces auditable regulatory compliance answers for Urban Cyber-Physical Systems (UCPS). The evaluated corpus is the **regulatory layer of smart-city digital infrastructure**: the EU AI Act (urban biometric surveillance and public-service AI), GDPR (citizen data in smart-city platforms), the NIS2 Directive (urban essential-service operators), the Cyber Resilience Act (connected urban devices), and the ISO/IEC 27001 / 42001 management-system standards.
+
+**Visual results report:** [`docs/evaluation_report.html`](docs/evaluation_report.html)
 
 ## The problem
 
