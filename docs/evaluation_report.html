@@ -173,6 +173,9 @@ figure.chart figcaption .s{display:block; font-size:.78rem; color:var(--muted); 
   margin-top:.35rem; font-variant-numeric:tabular-nums}
 .dotplot + .axis, .bars + .axis{margin-left:7.3rem}
 .ceiling{position:absolute; top:-2px; bottom:-2px; width:0; border-left:1.5px dashed var(--serious)}
+.xref{display:inline-block; font-family:var(--mono); font-size:.6rem; letter-spacing:.07em; text-transform:uppercase;
+  color:var(--muted); border:1px solid var(--rule); border-radius:2px; padding:.06rem .45rem;
+  margin-left:.7rem; vertical-align:middle; white-space:nowrap}
 .chartnote{font-size:.76rem; color:var(--muted); margin-top:.9rem; max-width:70ch}
 .chartnote b{color:var(--ink-2); font-weight:600}
 
@@ -285,7 +288,7 @@ footer.colophon{border-top:3px double var(--ink); margin-top:2rem; padding-top:.
   <div class="artno">Article 1</div>
   <div class="artbody">
     <h2>Scope and subject matter</h2>
-    <p>Urban Cyber-Physical Systems — water treatment, power substations, building automation, biometric systems in public space, citizen data platforms — operate under regulations that are amended, replaced, and withdrawn while the systems keep running. Together these instruments form the <strong>regulatory layer of smart-city digital infrastructure</strong>: the Cyber Resilience Act governs connected urban devices, the AI Act governs urban biometric and public-service AI, NIS2 governs urban essential-service operators, and GDPR governs citizen data in smart-city platforms. The evaluated corpus is the regulatory register below: nine EU instruments and international standards, indexed at clause level with hand-curated status, supersession, and jurisdiction metadata. Superseded instruments are kept in the corpus <em>deliberately</em> — they are the trap.</p>
+    <p>Urban Cyber-Physical Systems — water treatment, power substations, building automation, biometric systems in public space, citizen data platforms — operate under regulations that are amended, replaced, and withdrawn while the systems keep running. Together these instruments form the <strong>regulatory layer of smart-city digital infrastructure</strong>: the Cyber Resilience Act governs connected urban devices, the AI Act governs urban biometric and public-service AI, NIS2 governs urban essential-service operators, and GDPR governs citizen data in smart-city platforms. The evaluated corpus is the regulatory register below: nine EU instruments and international standards, indexed at clause level with hand-curated status, supersession, and jurisdiction metadata. Superseded instruments are kept in the corpus <em>deliberately</em> — they are the trap. <span class="xref">Paper · Table 2</span></p>
     <div class="tablewrap">
       <table class="register">
         <thead><tr><th>Instrument</th><th>CELEX / ref</th><th>Status</th><th>Superseded by</th><th>Type</th></tr></thead>
@@ -335,7 +338,7 @@ footer.colophon{border-top:3px double var(--ink); margin-top:2rem; padding-top:.
 <article class="art">
   <div class="artno">Article 3</div>
   <div class="artbody">
-    <h2>The architecture: verification before generation</h2>
+    <h2>The architecture: verification before generation <span class="xref">Paper · §3 · Fig. 2</span></h2>
     <p>Following the Simplex principle from safety-critical cyber-physical systems, correctness-critical checks are separated from probabilistic components. The Critic’s verdict is a pure SQLite lookup against the annotated registry — unit-test enforced to make zero LLM calls — so regulatory validity rests on authoritative metadata, not model recall.</p>
     <div class="flow">
       <div class="node">
@@ -384,7 +387,7 @@ footer.colophon{border-top:3px double var(--ink); margin-top:2rem; padding-top:.
 
     <h3>4.1 · The metric the architecture was built to win</h3>
     <figure class="chart">
-      <figcaption><span class="t">Supersession Detection Rate</span><span class="s">Share of trap probes where the system identified the active successor and rejected the superseded instrument · whiskers are 95% CIs</span></figcaption>
+      <figcaption><span class="t">Supersession Detection Rate <span class="xref">Paper · Table 4</span></span><span class="s">Share of trap probes where the system identified the active successor and rejected the superseded instrument · whiskers are 95% CIs</span></figcaption>
       <div class="dotplot">
         <span class="rl">BM25</span><span class="track"><span class="ci" style="left:45%;width:31%"></span><span class="dot" style="left:61%" data-tip="BM25 — 0.61 [0.45–0.76], n=33"></span><span class="dval" style="left:61%">0.61</span></span>
         <span class="rl">Dense RAG</span><span class="track"><span class="ci" style="left:26%;width:32%"></span><span class="dot" style="left:42%" data-tip="Dense RAG — 0.42 [0.26–0.58], n=31"></span><span class="dval" style="left:42%">0.42</span></span>
@@ -407,7 +410,7 @@ footer.colophon{border-top:3px double var(--ink); margin-top:2rem; padding-top:.
 
     <h3>4.2 · Compliance safety metrics, honestly reported</h3>
     <figure class="chart">
-      <figcaption><span class="t">Where the architecture does and does not separate</span><span class="s">95% CIs · shared 0–1 scale so flatness is visible, not hidden</span></figcaption>
+      <figcaption><span class="t">Where the architecture does and does not separate <span class="xref">Paper · Table 4</span></span><span class="s">95% CIs · shared 0–1 scale so flatness is visible, not hidden</span></figcaption>
       <div class="panelrow">
         <div class="panel">
           <div class="pt">Jurisdiction mismatch <small>· lower is better</small></div>
@@ -448,7 +451,7 @@ footer.colophon{border-top:3px double var(--ink); margin-top:2rem; padding-top:.
 
     <h3>4.3 · Retrieval quality</h3>
     <figure class="chart">
-      <figcaption><span class="t">Retrieval metrics at k = 5</span><span class="s">n = 59 probes with gold sets · sparse gold design (1–2 relevant clauses per probe) caps Precision@5 at 0.20</span></figcaption>
+      <figcaption><span class="t">Retrieval metrics at k = 5 <span class="xref">Paper · Table 5</span></span><span class="s">n = 59 probes with gold sets · sparse gold design (1–2 relevant clauses per probe) caps Precision@5 at 0.20</span></figcaption>
       <div class="panelrow">
         <div class="panel">
           <div class="pt">Precision@5 <small>· 0–0.25 scale, dashed line = 0.20 ceiling</small></div>
@@ -489,7 +492,7 @@ footer.colophon{border-top:3px double var(--ink); margin-top:2rem; padding-top:.
 
     <h3>4.4 · Generation quality</h3>
     <figure class="chart">
-      <figcaption><span class="t">Generation metrics, Haiku-as-judge</span><span class="s">Hand-rolled rubrics (documented deviation from RAGAS) · abstention answers excluded</span></figcaption>
+      <figcaption><span class="t">Generation metrics, Haiku-as-judge <span class="xref">Paper · Table 6</span></span><span class="s">Hand-rolled rubrics (documented deviation from RAGAS) · abstention answers excluded</span></figcaption>
       <details class="tv" open><summary>Table</summary>
         <table>
           <thead><tr><th>System</th><th>Faithfulness</th><th>Context Precision</th><th>Answer Relevance</th></tr></thead>
@@ -507,7 +510,7 @@ footer.colophon{border-top:3px double var(--ink); margin-top:2rem; padding-top:.
 
     <h3>4.5 · Cost of the safety property</h3>
     <figure class="chart">
-      <figcaption><span class="t">Latency and token consumption per query</span><span class="s">p25 latency shown — medians were inflated by SDK retry-backoff during rate-limit bursts on baseline runs; cross-system latency comparison needs caveating, not celebrating</span></figcaption>
+      <figcaption><span class="t">Latency and token consumption per query <span class="xref">Paper · Table 7</span></span><span class="s">p25 latency shown — medians were inflated by SDK retry-backoff during rate-limit bursts on baseline runs; cross-system latency comparison needs caveating, not celebrating</span></figcaption>
       <div class="panelrow">
         <div class="panel">
           <div class="pt">p25 latency (s) · retry-clean</div>
@@ -537,7 +540,7 @@ footer.colophon{border-top:3px double var(--ink); margin-top:2rem; padding-top:.
 
     <h3>4.6 · Critic Agent, validated standalone</h3>
     <figure class="chart">
-      <figcaption><span class="t">Temporal-validity classification on 30 hand-labelled chunks</span><span class="s">15 superseded + 15 in-force · pure SQLite registry lookup, zero LLM calls</span></figcaption>
+      <figcaption><span class="t">Temporal-validity classification on 30 hand-labelled chunks <span class="xref">Paper · Table 3 · §5.3.1</span></span><span class="s">15 superseded + 15 in-force · pure SQLite registry lookup, zero LLM calls</span></figcaption>
       <div class="cmwrap">
         <div class="cm" role="img" aria-label="Confusion matrix: 15 superseded correctly classified, 15 in-force correctly classified, zero errors">
           <span class="h"></span><span class="h">Pred. superseded</span><span class="h">Pred. in-force</span>
@@ -555,7 +558,7 @@ footer.colophon{border-top:3px double var(--ink); margin-top:2rem; padding-top:.
 
     <h3>4.7 · Benchmark composition</h3>
     <figure class="chart">
-      <figcaption><span class="t">78 probes, three failure surfaces</span><span class="s">Two trap probes (ST31, ST32) were reclassified to in-scope after Phase-2 review — ISO 27001 answers were substantively unchanged across editions, so there was no supersession to detect</span></figcaption>
+      <figcaption><span class="t">78 probes, three failure surfaces <span class="xref">Paper · §5.1</span></span><span class="s">Two trap probes (ST31, ST32) were reclassified to in-scope after Phase-2 review — ISO 27001 answers were substantively unchanged across editions, so there was no supersession to detect</span></figcaption>
       <div class="stack" role="img" aria-label="Probe composition: 34 supersession traps, 26 in-scope, 18 abstention">
         <div class="seg" style="flex:34; background:#104281" data-tip="34 supersession-trap probes — the obsolete instrument surfaces in top-5 under dense retrieval"><span>34</span></div>
         <div class="seg" style="flex:26; background:#2a78d6" data-tip="26 in-scope probes — answerable from the in-force corpus"><span>26</span></div>
@@ -584,6 +587,7 @@ footer.colophon{border-top:3px double var(--ink); margin-top:2rem; padding-top:.
 <footer class="colophon">
   <span>rag-evaluation-harness</span>
   <span>Priyad &amp; Karthick · York St John University</span>
+  <span>Cross-referenced to manuscript Tables 2–7</span>
   <span>Record generated 2026-07-10</span>
 </footer>
 
