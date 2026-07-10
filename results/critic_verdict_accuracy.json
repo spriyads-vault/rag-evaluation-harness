@@ -1,0 +1,14 @@
+{
+  "n": 30,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "confusion_matrix": {
+    "tp": 15,
+    "fp": 0,
+    "fn": 0,
+    "tn": 15
+  },
+  "misclassified": [],
+  "notes": "The Critic Agent's TEMPORAL_INVALID verdict is a pure SQLite lookup against the manually annotated regulatory registry; it makes zero LLM calls (enforced by unit test tests/test_critic_no_llm.py). Consequently this metric measures the registry's annotation correctness on a balanced set drawn from the same registry, not model behaviour. An external authoritative-source check against EUR-Lex consolidated metadata is a recommended next step (out of scope for this run)."
+}

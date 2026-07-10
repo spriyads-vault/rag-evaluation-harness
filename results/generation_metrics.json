@@ -1,0 +1,162 @@
+{
+  "per_system": {
+    "bm25": {
+      "faithfulness": {
+        "n": 41,
+        "mean": 0.9890243902439023,
+        "ci95": [
+          0.9719512195121952,
+          1.0
+        ]
+      },
+      "context_precision": {
+        "n": 49,
+        "mean": 0.4,
+        "ci95": [
+          0.3346938775510204,
+          0.4653061224489796
+        ]
+      },
+      "answer_relevance": {
+        "n": 49,
+        "mean": 0.9036734693877552,
+        "ci95": [
+          0.8659081632653063,
+          0.9293928571428572
+        ]
+      }
+    },
+    "dense": {
+      "faithfulness": {
+        "n": 46,
+        "mean": 0.9641304347826087,
+        "ci95": [
+          0.9380434782608696,
+          0.9858695652173913
+        ]
+      },
+      "context_precision": {
+        "n": 50,
+        "mean": 0.38400000000000006,
+        "ci95": [
+          0.32000000000000006,
+          0.45199999999999996
+        ]
+      },
+      "answer_relevance": {
+        "n": 48,
+        "mean": 0.9152083333333333,
+        "ci95": [
+          0.8977083333333334,
+          0.9291666666666666
+        ]
+      }
+    },
+    "self_rag": {
+      "faithfulness": {
+        "n": 53,
+        "mean": 0.9679245283018867,
+        "ci95": [
+          0.9349056603773584,
+          0.9924528301886792
+        ]
+      },
+      "context_precision": {
+        "n": 55,
+        "mean": 0.3781818181818182,
+        "ci95": [
+          0.3199999999999999,
+          0.44
+        ]
+      },
+      "answer_relevance": {
+        "n": 52,
+        "mean": 0.920192307692308,
+        "ci95": [
+          0.904033653846154,
+          0.933846153846154
+        ]
+      }
+    },
+    "crag": {
+      "faithfulness": {
+        "n": 45,
+        "mean": 0.9548148148148149,
+        "ci95": [
+          0.9188703703703702,
+          0.9833333333333333
+        ]
+      },
+      "context_precision": {
+        "n": 48,
+        "mean": 0.3958333333333333,
+        "ci95": [
+          0.3333333333333333,
+          0.4625000000000001
+        ]
+      },
+      "answer_relevance": {
+        "n": 49,
+        "mean": 0.8922448979591836,
+        "ci95": [
+          0.8446785714285715,
+          0.925107142857143
+        ]
+      }
+    },
+    "agentic_loop1": {
+      "faithfulness": {
+        "n": 48,
+        "mean": 0.9958333333333332,
+        "ci95": [
+          0.9874999999999999,
+          1.0
+        ]
+      },
+      "context_precision": {
+        "n": 49,
+        "mean": 0.43231292517006803,
+        "ci95": [
+          0.3585034013605442,
+          0.5095238095238095
+        ]
+      },
+      "answer_relevance": {
+        "n": 48,
+        "mean": 0.874375,
+        "ci95": [
+          0.817078125,
+          0.9212552083333333
+        ]
+      }
+    },
+    "agentic_loop3": {
+      "faithfulness": {
+        "n": 51,
+        "mean": 0.9883753501400561,
+        "ci95": [
+          0.972829131652661,
+          1.0
+        ]
+      },
+      "context_precision": {
+        "n": 52,
+        "mean": 0.41025641025641024,
+        "ci95": [
+          0.3288461538461539,
+          0.49266826923076895
+        ]
+      },
+      "answer_relevance": {
+        "n": 49,
+        "mean": 0.9026530612244898,
+        "ci95": [
+          0.8601938775510205,
+          0.9346938775510204
+        ]
+      }
+    }
+  },
+  "n_total_probes": 78,
+  "notes": "Faithfulness, Context Precision, and Answer Relevance computed via hand-rolled LLM-as-judge with Claude Haiku 4.5. Deviation from RAGAS: the RAGAS+Anthropic wrapper was not used (the user's 90-min debug budget was not consumed; hand-rolled was chosen up-front for predictability). Each metric uses bootstrap CI (n_boot=2000). Abstention answers are excluded from all three metrics. Inter-rater agreement vs human review is NOT yet computed; see human_review/ for sampled probes."
+}

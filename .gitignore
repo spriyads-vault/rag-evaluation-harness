@@ -1,0 +1,22 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+
+# Local data
+chroma_db/
+corpus/regulatory/raw/
+runs/
+.cache/
+*.sqlite
+*.sqlite-journal
+
+# Secrets
+.env
+.env.local
+
+# Editor
+.vscode/
+.idea/

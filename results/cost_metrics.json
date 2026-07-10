@@ -1,0 +1,71 @@
+{
+  "per_system": {
+    "bm25": {
+      "n": 77,
+      "latency_s_median": 11.002935166001407,
+      "latency_s_p25": 6.801074292001431,
+      "latency_s_p75": 20.531243542001903,
+      "latency_s_p99": 63.29282358399723,
+      "latency_s_mean": 16.610316540584165,
+      "tokens_total_median": 3760.0,
+      "tokens_input_median": 3560.0,
+      "tokens_output_median": 204.0
+    },
+    "dense": {
+      "n": 74,
+      "latency_s_median": 10.792058229499162,
+      "latency_s_p25": 4.231837457999063,
+      "latency_s_p75": 17.308823833001952,
+      "latency_s_p99": 91.51097075000143,
+      "latency_s_mean": 14.523544632378272,
+      "tokens_total_median": 3109.0,
+      "tokens_input_median": 2917.0,
+      "tokens_output_median": 216.0
+    },
+    "self_rag": {
+      "n": 75,
+      "latency_s_median": 11.377663166000275,
+      "latency_s_p25": 5.839073000002827,
+      "latency_s_p75": 18.407503083999472,
+      "latency_s_p99": 67.43081454099956,
+      "latency_s_mean": 15.451441271680281,
+      "tokens_total_median": 3730.0,
+      "tokens_input_median": 3168.0,
+      "tokens_output_median": 544.0
+    },
+    "crag": {
+      "n": 74,
+      "latency_s_median": 17.45905629200024,
+      "latency_s_p25": 11.676887708999857,
+      "latency_s_p75": 30.851802791999944,
+      "latency_s_p99": 104.15484983300121,
+      "latency_s_mean": 23.504109591810913,
+      "tokens_total_median": 5352.0,
+      "tokens_input_median": 5075.0,
+      "tokens_output_median": 325.0
+    },
+    "agentic_loop1": {
+      "n": 78,
+      "latency_s_median": 4.237361208000948,
+      "latency_s_p25": 2.7351860839989968,
+      "latency_s_p75": 5.878496666999126,
+      "latency_s_p99": 9.378748457998881,
+      "latency_s_mean": 4.40354129334572,
+      "tokens_total_median": 3488.0,
+      "tokens_input_median": 3173.5,
+      "tokens_output_median": 239.5
+    },
+    "agentic_loop3": {
+      "n": 78,
+      "latency_s_median": 4.284079229000781,
+      "latency_s_p25": 2.7389385419992323,
+      "latency_s_p75": 5.424329707999277,
+      "latency_s_p99": 8.269713417001185,
+      "latency_s_mean": 4.235737423641321,
+      "tokens_total_median": 3533.0,
+      "tokens_input_median": 3173.5,
+      "tokens_output_median": 264.0
+    }
+  },
+  "notes": "Latency includes the full system pipeline (retrieval + LLM + post-processing). Tokens include all LLM calls made by the system (e.g. CRAG evaluator + rewrite + generation; Agentic all formatting calls). The Proposed system is reported in two configurations: loop bound = 1 (agentic_loop1) and loop bound = 3 (agentic_loop3). IMPORTANT INTERPRETATION CAVEAT: the per-call latencies on the Haiku-based systems (BM25, Dense, Self-RAG, CRAG) carry heavy right-skew from SDK retry-backoff waits triggered by 429 rate-limit responses on a fresh-account tier; p99 latencies are 60\u2013100 s while p25 is 4\u201312 s. The Agentic (Opus) systems were scheduled later in the queue when rate-limit pressure had cleared, so their distribution is clean (p25=2.7s, p99=9s). The p25 column is the cleanest available proxy for true per-call model latency; the median reflects the rate-limit-affected reality. Real production deployments on higher API tiers would not exhibit this confound."
+}
