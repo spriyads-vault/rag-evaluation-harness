@@ -20,3 +20,6 @@ runs/
 # Editor
 .vscode/
 .idea/
+
+# Manuscript revision packs
+*.docx
