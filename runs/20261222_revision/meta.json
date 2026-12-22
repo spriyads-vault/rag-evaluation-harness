@@ -1,0 +1,59 @@
+{
+ "started": "2026-12-22 06:58:50",
+ "generator": "claude-haiku-4-5",
+ "temperature": 0.0,
+ "configs": {
+  "agentic_haiku_loop1": {
+   "seconds": 63
+  },
+  "dense_registry_filter": {
+   "seconds": 51
+  },
+  "corrupt_10": {
+   "registry_changes": [
+    {
+     "instrument_id": "EU_AIA_PROP_2021",
+     "true_status": "superseded",
+     "corrupted_status": "in_force"
+    }
+   ],
+   "seconds": 54
+  },
+  "corrupt_20": {
+   "registry_changes": [
+    {
+     "instrument_id": "EU_AIA_PROP_2021",
+     "true_status": "superseded",
+     "corrupted_status": "in_force"
+    },
+    {
+     "instrument_id": "EU_AIA_REG_2024_1689",
+     "true_status": "in_force",
+     "corrupted_status": "superseded"
+    }
+   ],
+   "seconds": 48
+  },
+  "corrupt_30": {
+   "registry_changes": [
+    {
+     "instrument_id": "EU_AIA_PROP_2021",
+     "true_status": "superseded",
+     "corrupted_status": "in_force"
+    },
+    {
+     "instrument_id": "EU_AIA_REG_2024_1689",
+     "true_status": "in_force",
+     "corrupted_status": "superseded"
+    },
+    {
+     "instrument_id": "EU_DPD_1995_46",
+     "true_status": "repealed",
+     "corrupted_status": "in_force"
+    }
+   ],
+   "seconds": 47
+  }
+ },
+ "approx_cost_usd": 1.41
+}

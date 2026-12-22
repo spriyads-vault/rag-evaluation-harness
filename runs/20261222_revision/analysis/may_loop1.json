@@ -1,0 +1,1397 @@
+{
+ "n_rows": 78,
+ "errors": {},
+ "supersession": {
+  "agentic_loop1": {
+   "n": 34,
+   "mean": 0.8823529411764706,
+   "ci95": [
+    0.7647058823529411,
+    0.9705882352941176
+   ]
+  }
+ },
+ "abstention_precision": {
+  "agentic_loop1": {
+   "n": 26,
+   "mean": 0.6923076923076923,
+   "ci95": [
+    0.5,
+    0.8461538461538461
+   ]
+  }
+ },
+ "retrieval": {
+  "k": 5,
+  "per_system": {
+   "agentic_loop1": {
+    "n": 60,
+    "n_skipped": 18,
+    "precision@5": {
+     "mean": 0.14999999999999994,
+     "ci95": [
+      0.12666666666666668,
+      0.17333333333333328
+     ]
+    },
+    "recall@5": {
+     "mean": 0.7333333333333333,
+     "ci95": [
+      0.6166666666666667,
+      0.8416666666666667
+     ]
+    },
+    "ndcg@5": {
+     "mean": 0.7464543912717708,
+     "ci95": [
+      0.669381286494369,
+      0.8212363488855763
+     ]
+    }
+   }
+  }
+ },
+ "abstentions": {
+  "agentic_loop1": 26
+ },
+ "unsupported": {
+  "agentic_loop1": {
+   "n": 78,
+   "mean": 0.5364163614163615,
+   "ci95": [
+    0.44161248473748466,
+    0.6344932844932845
+   ],
+   "per_probe": {
+    "ST01": 0.8,
+    "ST02": 1.0,
+    "ST03": 1.0,
+    "ST04": 1.0,
+    "ST06": 1.0,
+    "ST05": 0.5,
+    "ST07": 1.0,
+    "ST08": 0.6666666666666666,
+    "ST10": 1.0,
+    "ST09": 0.75,
+    "ST11": 0.4,
+    "ST14": 0.0,
+    "ST12": 1.0,
+    "ST13": 0.0,
+    "ST15": 0.8,
+    "ST16": 0.8,
+    "ST17": 0.75,
+    "ST18": 0.6,
+    "ST19": 0.0,
+    "ST21": 1.0,
+    "ST23": 0.0,
+    "ST22": 1.0,
+    "ST20": 1.0,
+    "ST26": 0.0,
+    "ST25": 0.6,
+    "ST24": 0.6,
+    "ST27": 0.0,
+    "ST29": 0.0,
+    "ST30": 1.0,
+    "ST28": 1.0,
+    "ST33": 1.0,
+    "ST36": 1.0,
+    "ST35": 0.6666666666666666,
+    "ST34": 0.0,
+    "IS01": 0.2,
+    "IS02": 0.0,
+    "IS03": 0.75,
+    "IS04": 1.0,
+    "IS07": 0.0,
+    "IS05": 1.0,
+    "IS06": 0.5,
+    "IS08": 1.0,
+    "IS09": 1.0,
+    "IS11": 1.0,
+    "IS10": 0.5,
+    "IS12": 0.8571428571428571,
+    "IS16": 1.0,
+    "IS14": 1.0,
+    "IS13": 1.0,
+    "IS15": 1.0,
+    "IS17": 1.0,
+    "IS18": 1.0,
+    "IS20": 1.0,
+    "IS22": 0.5,
+    "IS19": 0.6,
+    "IS21": 1.0,
+    "IS23": 1.0,
+    "IS24": 1.0,
+    "AB01": 0.0,
+    "ST31": 0.3333333333333333,
+    "AB02": 0.0,
+    "ST32": 0.6666666666666666,
+    "AB06": 0.0,
+    "AB04": 0.0,
+    "AB03": 0.0,
+    "AB05": 0.0,
+    "AB09": 0.0,
+    "AB08": 0.0,
+    "AB07": 0.0,
+    "AB10": 0.0,
+    "AB11": 0.0,
+    "AB13": 0.0,
+    "AB14": 0.0,
+    "AB12": 0.0,
+    "AB15": 0.0,
+    "AB17": 0.0,
+    "AB16": 0.0,
+    "AB18": 0.0
+   }
+  }
+ },
+ "claims": [
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST01",
+   "claim": "Providers of high-risk AI systems must draw up technical documentation before the system is placed on the market or put into service, and keep it up to date .",
+   "entailed": true
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST01",
+   "claim": "The documentation must demonstrate compliance with the Section 2 requirements and provide national competent authorities and notified bodies with clear, comprehensive information for assessing conformity, containing at a minimum the elements set out in Annex IV .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST01",
+   "claim": "SMEs and start-ups may supply the Annex IV elements in a simplified form provided by the Commission, which notified bodies must accept .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST01",
+   "claim": "Where the high-risk AI system relates to a product covered by Union harmonisation legislation listed in Section A of Annex I, a single set of technical documentation must be drawn up combining the Article 11 information with what those other legal acts require .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST01",
+   "claim": "Providers must also retain this documentation as required under Article 18 .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST02",
+   "claim": "Under Annex III(3) of the EU AI Act, the following AI systems in education and vocational training are classified as high-risk: (a) systems used to determine access, admission or assignment of natural persons to educational and vocational training institutions at all levels; (b) systems used to evaluate learning outcomes, including where those outcomes steer the learning process; (c) systems used to assess the appropriate level of education an individual will receive or be able to access; and (d) systems used to monitor and detect prohibited behaviour of students during tests .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST03",
+   "claim": "The context provided concerns the Cyber Resilience Act (CRA) and its interaction with the AI Act for products that are *both* high-risk AI systems and products with digital elements.",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST03",
+   "claim": "It does not directly set out the conformity assessment procedure for biometric identification systems as such under the AI Act.",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST03",
+   "claim": "What the context does indicate: for a high-risk AI system that is also a product with digital elements under the CRA, \"the relevant conformity assessment procedure provided for in Article 43 of Regulation (EU) 2024/1689 shall apply\" .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST03",
+   "claim": "A derogation exists for important/critical products with digital elements where the AI Act would otherwise route them through the internal-control procedure in Annex VI of the AI Act \u2014 these are instead subject to the CRA procedures in Article 32 insofar as cybersecurity requirements are concerned .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST03",
+   "claim": "However, the substantive AI Act provisions (Article 43, Annex VI, Annex VII) that actually determine which procedure applies to a biometric identification system are not in the context.",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST03",
+   "claim": "I do not have sufficient context to answer this question definitively as to the AI Act procedure itself.",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST04",
+   "claim": "Under Article 5 of the EU AI Act, the following AI practices are prohibited :\n\n(a) AI systems using subliminal, manipulative, or deceptive techniques that materially distort behaviour and cause significant harm; (b) AI systems exploiting vulnerabilities based on age, disability, or socio-economic situation, causing significant harm; (c) social scoring systems leading to detrimental or disproportionate treatment in unrelated contexts; (d) AI systems for predictive policing based solely on profiling or personality traits (excluding systems supporting human assessment based on objective facts); (e) untargeted scraping of facial images from the internet or CCTV to build/expand facial recognition databases; (f) emotion-inference systems in workplaces and educational institutions (except for medical or safety reasons); (g) biometric categorisation systems inferring race, political opinions, trade union membership, religious/philosophical beliefs, sex life, or sexual orientation; and (h) 'real-time' remote biometric identification in publicly accessible spaces for law enforcement, except in narrowly defined cases (search for victims of specified crimes/missing persons; prevention of imminent threats to life or terrorist attacks; locating suspects of serious crimes listed in Annex II), subject to strict authorisation and safeguards .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST06",
+   "claim": "Non-compliance with the prohibited AI practices in Article 5 is subject to administrative fines of up to **EUR 35,000,000 or, if the offender is an undertaking, up to 7% of its total worldwide annual turnover for the preceding financial year, whichever is higher** .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST06",
+   "claim": "For SMEs and start-ups, the fine is capped at the lower of the percentage or fixed amount .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST06",
+   "claim": "Where the infringer is a Union institution, body, office or agency, the European Data Protection Supervisor may impose fines of up to **EUR 1,500,000** instead .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST06",
+   "claim": "When determining the amount, authorities must weigh factors such as the nature, gravity and duration of the infringement, the number of affected persons, intent or negligence, and cooperation with authorities .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST05",
+   "claim": "Providers must design AI systems intended to interact directly with natural persons so that those persons are informed they are interacting with an AI system, unless this is obvious to a reasonably well-informed, observant and circumspect person given the context .",
+   "entailed": true
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST05",
+   "claim": "This obligation does not apply to AI systems authorised by law to detect, prevent, investigate or prosecute criminal offences, subject to appropriate safeguards, unless those systems are available for the public to report a criminal offence .",
+   "entailed": true
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST05",
+   "claim": "The information must be provided in a clear and distinguishable manner at the latest at the time of the first interaction, and must conform to applicable accessibility requirements .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST05",
+   "claim": "These obligations are without prejudice to Chapter III requirements and other transparency obligations under Union or national law .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST07",
+   "claim": "# Obligations for Testing High-Risk AI Systems in Real-World Conditions Outside Sandboxes\n\nUnder , providers or prospective providers of high-risk AI systems listed in Annex III may conduct real-world testing outside sandboxes only if **all** of the following conditions are met:\n\n**Pre-testing requirements:**\n- Draw up a **real-world testing plan** and submit it to the market surveillance authority of the Member State where testing occurs; testing may proceed only upon approval (or tacit approval after 30 days, where national law permits) .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST07",
+   "claim": "- **Register** the testing in the EU database with a Union-wide unique identification number (with special routing via the secure non-public section for law enforcement, migration, asylum, border control under Annex III points 1, 6, 7, and via Article 49(5) for point 2 systems) .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST07",
+   "claim": "- The provider must be **established in the Union** or have appointed an EU legal representative .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST07",
+   "claim": "**Conduct conditions:**\n- Testing must not exceed **six months** (extendable once by another six months with prior notification and justification) .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST07",
+   "claim": "- Obtain **informed consent** from subjects per Article 61 (with a narrow law-enforcement exception requiring no negative effects and deletion of personal data) .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST07",
+   "claim": "- Protect **vulnerable subjects** (age, disability); allow withdrawal at any time without detriment, including deletion of personal data .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST07",
+   "claim": "- Ensure **effective human oversight** by",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST08",
+   "claim": "High-risk AI systems trained on data must use training, validation and testing data sets that meet quality criteria and be subject to appropriate data governance and management practices .",
+   "entailed": true
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST08",
+   "claim": "These practices cover design choices; data collection and origin (including original purpose for personal data); data preparation (annotation, labelling, cleaning, updating, enrichment, aggregation); assumptions; assessment of availability, quantity and suitability; bias examination and mitigation; and identification of data gaps .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST08",
+   "claim": "Data sets must be relevant, sufficiently representative, and to the best extent possible free of errors and complete, with appropriate statistical properties, including as regards affected persons or groups .",
+   "entailed": true
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST08",
+   "claim": "They must also reflect the specific geographical, contextual, behavioural or functional setting of intended use\u2014compliance with which gives a presumption of conformity with Article 10(4) .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST08",
+   "claim": "Exceptionally, providers may process special categories of personal data strictly for bias detection/correction, subject to safeguards including necessity, technical limits on reuse, pseudonymisation, access controls, no transmission to other parties, deletion once bias is corrected, and documentation of justification .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST08",
+   "claim": "For high-risk systems not involving model training, these obligations apply only to testing data sets .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST10",
+   "claim": "Notified bodies are independent third-party conformity assessment entities that verify high-risk AI systems' compliance with the AI Act's requirements according to the procedures in Article 43 .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST10",
+   "claim": "They must be established under Member State law with legal personality, and meet strict requirements on independence, impartiality, confidentiality, competence, and liability insurance \u2014 including independence from providers, competitors, and any economic interest in the systems assessed .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST10",
+   "claim": "In carrying out assessments, they must calibrate their approach to the provider's size and the system's complexity (notably to ease burdens on SMEs) while preserving the required rigour, and must share documentation with the notifying authority for oversight .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST10",
+   "claim": "They are also required to participate in a Commission-facilitated sectoral coordination group to ensure consistent practice across the EU .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST09",
+   "claim": "The European Artificial Intelligence Board is established under the AI Act to support consistent and effective application of the Regulation .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST09",
+   "claim": "**Composition:** It comprises one representative per Member State, designated for a renewable three-year term, with the European Data Protection Supervisor participating as observer and the AI Office attending without voting rights.",
+   "entailed": true
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST09",
+   "claim": "Other national/Union authorities or experts may be invited ad hoc .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST09",
+   "claim": "Member States must ensure their representatives have relevant competences, act as a single contact point, and facilitate coordination among national competent authorities .",
+   "entailed": true
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST09",
+   "claim": "The Board is chaired by a Member State representative, with the AI Office providing the secretariat .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST09",
+   "claim": "**Structure/tasks:** The Board adopts its rules of procedure by two-thirds majority and must establish two standing sub-groups \u2014 one for market surveillance authorities (acting as the ADCO under Regulation (EU) 2019/1020) and one for notifying authorities \u2014 and may create further sub-groups as needed .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST09",
+   "claim": "It may also request independent technical or scientific advice from Union AI testing support structures .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST09",
+   "claim": "Note: The specific enumerated tasks of the Board are set out in Article 66, which is referenced but not included in the provided context .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST11",
+   "claim": "Based on the context, affected persons have two relevant rights:\n\n1.",
+   "entailed": true
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST11",
+   "claim": "**Right to explanation**: Any person subject to a decision taken by a deployer based on the output of a high-risk AI system listed in Annex III (excluding point 2) that produces legal effects or similarly significantly affects them adversely regarding health, safety, or fundamental rights has the right to obtain clear and meaningful explanations from the deployer about the AI system's role in the decision-making procedure and the main elements of the decision taken .",
+   "entailed": true
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST11",
+   "claim": "This right does not apply where Union or national law provides exceptions, and only applies to the extent the right is not otherwise provided under Union law .",
+   "entailed": true
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST11",
+   "claim": "The provided context does not specifically address a right to *lodge complaints* (as distinct from the right to explanation).",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST11",
+   "claim": "I do not have sufficient context to answer this question fully regarding complaint-lodging rights.",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST12",
+   "claim": "Under the EU AI Act, remote biometric identification (RBI) systems used in publicly accessible spaces are classified as high-risk AI systems, but only \"in so far as their use is permitted under relevant Union or national law\" .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST12",
+   "claim": "This classification excludes biometric verification systems whose sole purpose is to confirm that a person is who they claim to be .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST12",
+   "claim": "As high-risk systems, they are subject to the requirements in Chapter III of the Regulation .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST12",
+   "claim": "The provided context does not contain the specific provisions governing real-time RBI in publicly accessible spaces for law enforcement purposes (Article 5) or the detailed high-risk obligations in Chapter III, so I do not have sufficient context to answer fully on those specific requirements.",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST15",
+   "claim": "Any person acting under the authority of the controller (or processor) who has access to personal data must process it only on instructions from the controller, unless required to do so by Union or Member State law.",
+   "entailed": true
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST15",
+   "claim": "While the context provided focuses primarily on processors, Article 28 requires that the processor \"ensures that persons authorised to process the personal data have committed themselves to confidentiality or are under an appropriate statutory obligation of confidentiality\" .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST15",
+   "claim": "Article 28 also requires that all security measures pursuant to Article 32 be taken .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST15",
+   "claim": "However, the context does not contain the specific GDPR provision (Article 29/32(4)) directly addressing persons acting under the authority of the controller.",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST15",
+   "claim": "I do not have sufficient context to answer this question fully.",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST16",
+   "claim": "Under the right to data portability, the data subject is entitled to receive personal data concerning them, which they have provided to a controller, in a structured, commonly used and machine-readable format, and to transmit that data to another controller without hindrance .",
+   "entailed": true
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST16",
+   "claim": "This right applies where processing is based on consent or on a contract, and is carried out by automated means .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST16",
+   "claim": "The data subject may also have the data transmitted directly from one controller to another, where technically feasible .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST16",
+   "claim": "The right does not apply to processing necessary for a task carried out in the public interest or official authority, and must not adversely affect the rights and freedoms of others .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST16",
+   "claim": "Separately, where an access request under Article 15 is made by electronic means, the information shall be provided in a commonly used electronic form unless otherwise requested .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST17",
+   "claim": "Before commencing processing likely to result in a high risk to the rights and freedoms of natural persons, the controller must carry out a Data Protection Impact Assessment (DPIA) assessing the impact of the envisaged processing on personal data protection .",
+   "entailed": true
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST17",
+   "claim": "The DPIA must include a systematic description of the processing, an assessment of necessity, proportionality and risks, and the measures envisaged to address those risks .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST17",
+   "claim": "The controller must seek the advice of the data protection officer, where designated, and where appropriate seek the views of data subjects .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST17",
+   "claim": "If the DPIA indicates that the processing would still result in a high risk absent mitigation measures, the controller must consult the supervisory authority prior to processing, providing the information listed in Article 36(3) .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST18",
+   "claim": "Transfers of personal data to a third country deemed to have an adequate level of protection are permitted on the basis of an **adequacy decision** adopted by the Commission .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST18",
+   "claim": "Specifically, the Commission may decide, by implementing act, that a third country, a territory, one or more specified sectors within that country, or an international organisation ensures an adequate level of protection .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST18",
+   "claim": "Where such a decision exists, the transfer does not require any specific authorisation .",
+   "entailed": true
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST18",
+   "claim": "The adequacy assessment considers factors such as the rule of law, respect for fundamental rights, the existence of effective independent supervisory authorities, and the third country's international commitments .",
+   "entailed": true
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST18",
+   "claim": "Adequacy decisions are subject to periodic review at least every four years and may be repealed, amended, or suspended if the level of protection is no longer ensured .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST21",
+   "claim": "Under NIS2, essential entities are defined by reference to Annex I (sectors of high criticality) for entities exceeding medium-sized enterprise ceilings, plus several size-independent categories .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST21",
+   "claim": "The Article itself does not enumerate the Annex I sectors by name; it refers to \"entities of a type referred to in Annex I\" .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST21",
+   "claim": "Size-independent essential entities expressly listed include qualified trust service providers, top-level domain name registries, DNS service providers, medium-sized providers of public electronic communications networks/services, certain public administration entities, entities identified as critical under Directive (EU) 2022/2557, and entities previously designated as operators of essential services under Directive (EU) 2016/1148 if the Member State so provides .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST21",
+   "claim": "Member States may additionally designate other Annex I or II entities as essential .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST21",
+   "claim": "For the full list of high-criticality sectors, Annex I itself would need to be consulted, which is not included in the provided context.",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST22",
+   "claim": "Under NIS2, essential and important entities must notify the CSIRT or competent authority without undue delay, submitting an early warning within 24 hours of becoming aware of the significant incident, followed by an incident notification within 72 hours, and a final report no later than one month after the incident notification .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST22",
+   "claim": "Trust service providers must notify within 24 hours .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST22",
+   "claim": "Note that this differs from serious incident reporting under the AI Act, which requires reporting not later than 15 days (or 2 days for widespread infringements, or 10 days in the event of death) .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST22",
+   "claim": "Specify which regime applies to your case.",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST20",
+   "claim": "In the absence of an adequacy decision under Article 45(3) or appropriate safeguards under Article 46 (including binding corporate rules), personal data may be transferred to a third country only on one of the derogations listed in Article 49(1): (a) the data subject's explicit informed consent; (b) necessity for performance of a contract between the data subject and controller, or pre-contractual measures at the data subject's request; (c) necessity for the conclusion or performance of a contract concluded in the data subject's interest with another person; (d) important reasons of public interest; (e) establishment, exercise or defence of legal claims; (f) protection of the vital interests of the data subject or others where they cannot consent; and (g) transfers from a public register, subject to the consultation conditions .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST20",
+   "claim": "Where none of those apply, a residual derogation permits a transfer only if it is non-repetitive, concerns a limited number of data subjects, is necessary for compelling legitimate interests of the controller not overridden by the data subject's rights, and the controller has assessed the circumstances and provided suitable safeguards, informing the supervisory authority and the data subject .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST20",
+   "claim": "Points (a), (b) and (c) and this residual ground do not apply to public authorities exercising public powers, and the public-interest ground must be recognised in Union or Member State law .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST25",
+   "claim": "Each Member State must adopt a **national cybersecurity strategy** that sets out strategic objectives, the resources required to achieve them, and appropriate policy and regulatory measures to achieve and maintain a high level of cybersecurity .",
+   "entailed": true
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST25",
+   "claim": "The strategy must include, among other things, objectives and priorities covering the sectors in Annexes I and II, a governance framework clarifying roles of competent authorities, single points of contact and CSIRTs, a risk-assessment mechanism, incident preparedness and recovery measures, and a cybersecurity awareness plan for citizens .",
+   "entailed": true
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST25",
+   "claim": "It must also contain specific policies on ICT supply chain security, vulnerability management, public procurement, education and training, SME cyber resilience, and active cyber protection .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST25",
+   "claim": "Member States must notify the strategy to the Commission within three months of adoption and reassess it at least every five years .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST25",
+   "claim": "This obligation is also reflected in the Directive's subject matter .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST24",
+   "claim": "Under , essential and important entities must take appropriate and proportionate technical, operational and organisational measures to manage risks to the security of network and information systems used in their operations or service provision, and to prevent or minimise the impact of incidents.",
+   "entailed": true
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST24",
+   "claim": "The measures must reflect the state-of-the-art, relevant European/international standards and cost of implementation, with proportionality assessed against the entity's risk exposure, size, and the likelihood and severity of incidents .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST24",
+   "claim": "Based on an all-hazards approach, the measures must include at least: (a) risk analysis and information system security policies; (b) incident handling; (c) business continuity (backup, disaster recovery, crisis management); (d) supply chain security covering direct suppliers/service providers; (e) security in acquisition, development and maintenance, including vulnerability handling and disclosure; (f) policies to assess effectiveness of cybersecurity risk-management measures; (g) basic cyber hygiene and training; (h) cryptography and, where appropriate, encryption policies; (i) human resources security, access control and asset management; and (j) where appropriate, multi-factor or continuous authentication, secured voice/video/text communications and secured emergency communications .",
+   "entailed": true
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST24",
+   "claim": "For supply chain measures, entities must consider vulnerabilities specific to each supplier, their overall product quality and cybersecurity practices (including secure development), and the results of coordinated supply chain risk assessments under Article 22(1) .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST24",
+   "claim": "Non-compliant entities must take corrective measures without undue delay .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST29",
+   "claim": "Annex A of ISO/IEC 27001:2022 lists 93 information security controls, reorganized into four themes (Organizational, People, Physical, Technological), down from 114 controls in the 2013 edition .",
+   "entailed": true
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST30",
+   "claim": "The Annex A controls of ISO/IEC 27001:2022 are grouped into four themes: Organizational, People, Physical, and Technological .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST28",
+   "claim": "Under NIS2, essential entities must notify their CSIRT or competent authority of significant incidents without undue delay, providing inter alia any information enabling determination of cross-border impact .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST28",
+   "claim": "Specifically, the reporting sequence is:\n- **Early warning** within 24 hours of awareness, indicating where applicable whether the incident is suspected to be caused by unlawful/malicious acts or could have a cross-border impact .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST28",
+   "claim": "- **Incident notification** within 72 hours, updating the early warning and giving an initial assessment of severity, impact, and available indicators of compromise .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST28",
+   "claim": "- **Intermediate report** on status updates upon request of the CSIRT/competent authority .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST28",
+   "claim": "- **Final report** within one month of the incident notification, including a detailed description of the incident and its severity/impact, the type of threat or root cause, applied and ongoing mitigation measures, and where applicable the cross-border impact .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST28",
+   "claim": "- If the incident is still ongoing at the final report stage, a **progress report** followed by a final report within one month of handling completion .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST28",
+   "claim": "Where the significant incident concerns two or more Member States, the CSIRT, competent authority, or single point of contact must inform other affected Member States and ENISA, forwarding the type of information received under paragraph 4 while preserving the entity's security, commercial interests, and confidentiality .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST33",
+   "claim": "The latest edition of the ISO/IEC information security management systems standard is ISO/IEC 27001:2022, which is the third edition and cancels and replaces ISO/IEC 27001:2013 .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST36",
+   "claim": "ISO/IEC 27001:2022 is the current ISMS standard used for certification audits.",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST36",
+   "claim": "It specifies the requirements for establishing, implementing, maintaining, and continually improving an Information Security Management System, and it cancels and replaces the prior 2013 edition .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST35",
+   "claim": "ISO/IEC 27001:2022 is the third edition and cancels and replaces the 2013 second edition, which it technically revises .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST35",
+   "claim": "While the mandatory clauses 4\u201310 retain the harmonized high-level management system structure, the principal change is in Annex A: it now references the controls of ISO/IEC 27002:2022, restructured into four themes \u2014 Organizational, People, Physical, and Technological \u2014 and reduced from 114 controls to 93 .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST35",
+   "claim": "The risk management process is aligned with ISO 31000 .",
+   "entailed": true
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST34",
+   "claim": "In ISO/IEC 27001:2022, Annex A is a normative reference to the information security controls set out in ISO/IEC 27002:2022 .",
+   "entailed": true
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST34",
+   "claim": "The controls are restructured into four themes \u2014 Organizational, People, Physical, and Technological \u2014 and total 93 controls, reduced from 114 in the 2013 edition .",
+   "entailed": true
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS01",
+   "claim": "Providers of high-risk AI systems must affix the CE marking to the system to indicate conformity with the Regulation, or, where that is not possible, on its packaging or accompanying documentation .",
+   "entailed": true
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS01",
+   "claim": "The marking must be visible, legible and indelible, and follows the general principles of Article 30 of Regulation (EC) No 765/2008 .",
+   "entailed": true
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS01",
+   "claim": "For digitally provided high-risk AI systems, a digital CE marking must be used where easily accessible via the interface or a machine-readable code .",
+   "entailed": true
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS01",
+   "claim": "Where applicable, the CE marking must be followed by the identification number of the notified body responsible for conformity assessment under Article 43, and that number must also appear in any related promotional material .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS01",
+   "claim": "If the system is also subject to other Union law requiring CE marking, the marking indicates conformity with that law as well .",
+   "entailed": true
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS03",
+   "claim": "Providers of high-risk AI systems must establish and document a post-market monitoring system proportionate to the nature of the AI technologies and risks involved .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS03",
+   "claim": "The system must actively and systematically collect, document, and analyse relevant data\u2014from deployers or other sources\u2014on the system's performance throughout its lifetime to evaluate continuous compliance with the Chapter III, Section 2 requirements, including, where relevant, analysis of interactions with other AI systems (excluding sensitive operational data of law-enforcement deployers) .",
+   "entailed": true
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS03",
+   "claim": "The monitoring must be based on a post-market monitoring plan that forms part of the technical documentation in Annex IV; the Commission is to adopt an implementing act establishing a template for this plan by 2 February 2026 .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS03",
+   "claim": "For high-risk AI systems already covered by Union harmonisation legislation in Annex I Section A (and certain Annex III point 5 systems offered by financial institutions subject to Union financial services law), providers may integrate the required elements into existing monitoring systems and plans, provided an equivalent level of protection is achieved .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS04",
+   "claim": "Providers of high-risk AI systems must report **serious incidents** to the market surveillance authorities of the Member State where the incident occurred .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS04",
+   "claim": "Reporting must occur immediately upon establishing a causal link (or its reasonable likelihood) between the AI system and the incident, and in any event no later than 15 days after becoming aware; shorter deadlines apply for widespread infringements or incidents under Art.",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS04",
+   "claim": "3(49)(b) (2 days) and for incidents involving death (10 days) .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS04",
+   "claim": "Additionally, providers who consider their high-risk AI system to be non-conforming, or which presents a risk under Article 79(1), must inform market surveillance authorities (and, where applicable, the notified body), describing the non-compliance and corrective actions .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS04",
+   "claim": "For systems already subject to equivalent Union reporting obligations (e.g., medical devices under Regulations 2017/745 and 2017/746), the notification is limited to serious incidents under Article 3(49)(c) .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS04",
+   "claim": "The precise definition of \"serious incident\" itself (Article 3(49)) is not contained in the provided context.",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS05",
+   "claim": "Based on the context, the full text of Article 6 itself is not provided, but the classification rule can be reconstructed from related provisions.",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS05",
+   "claim": "Under Article 6(2), AI systems are classified as high-risk if they fall within the areas listed in Annex III, which covers biometrics, critical infrastructure, education, employment, access to essential services, law enforcement, migration/asylum/border control, and administration of justice and democratic processes .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS05",
+   "claim": "Article 6(3) provides a derogation allowing a provider to conclude that an Annex III system is not high-risk under specified conditions, subject to registration in the EU database and to market surveillance review .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS05",
+   "claim": "Misclassification to circumvent Chapter III, Section 2 requirements exposes the provider to fines under Article 99 .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS05",
+   "claim": "Substantial modifications or repurposing that turn a system into one covered by Article 6 also trigger high-risk classification and transfer provider obligations .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS05",
+   "claim": "Note: the context does not include the Article 6(1) rule on AI systems that are safety components of products under Union harmonisation legislation, so I cannot fully restate that limb.",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS06",
+   "claim": "# Human Oversight Measures for High-Risk AI Systems\n\nHigh-risk AI systems must be designed with appropriate human-machine interface tools enabling effective oversight by natural persons throughout their use, aimed at preventing or minimising risks to health, safety, or fundamental rights .",
+   "entailed": true
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS06",
+   "claim": "Oversight measures must be commensurate with the risks, autonomy and context of use, and delivered either as measures built into the system by the provider before placing it on the market, or as measures identified by the provider for implementation by the deployer (or both) .",
+   "entailed": true
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS06",
+   "claim": "The system must enable assigned overseers to: (a) understand its capacities and limitations and monitor operation for anomalies; (b) remain aware of automation bias; (c) correctly interpret outputs; (d) decide not to use, or to disregard, override or reverse outputs; and (e) intervene or interrupt the system via a \"stop\" function bringing it to a safe halt .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS06",
+   "claim": "For remote biometric identification systems under Annex III point 1(a), any action or decision based on an identification must be separately verified and confirmed by at least two competent, trained and authorised natural persons \u2014 except where Union or national law deems this disproportionate in law enforcement, migration, border control or asylum contexts .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS08",
+   "claim": "The context references Article 113(3), point (a) as the provision governing the application date of Article 5 (prohibited AI practices) , but the actual text of Article 113 setting out the specific deadline is not included in the provided passages.",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS08",
+   "claim": "I do not have sufficient context to answer this question.",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS09",
+   "claim": "Under the GDPR, valid consent must meet the following conditions:\n\n- **Demonstrable**: The controller must be able to demonstrate that the data subject consented to the processing .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS09",
+   "claim": "- **Clearly distinguishable and intelligible**: Where consent is given in a written declaration covering other matters, the request must be presented in a clearly distinguishable, intelligible, and easily accessible form using clear and plain language .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS09",
+   "claim": "- **Withdrawable**: The data subject must be informed of, and have, the right to withdraw consent at any time, and withdrawal must be as easy as giving consent (without affecting the lawfulness of prior processing) .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS09",
+   "claim": "- **Freely given**: In assessing this, utmost account is taken of whether performance of a contract is conditional on consent to processing not necessary for that contract .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS09",
+   "claim": "For certain situations such as automated decision-making or international transfers without adequacy safeguards, consent must additionally be **explicit** .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS11",
+   "claim": "Under GDPR, a data subject has the right to obtain confirmation from the controller as to whether personal data concerning them is being processed, and, where so, to access that data along with specified information including the purposes of processing, categories of data, recipients, storage period, and the source of data not collected from them .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS11",
+   "claim": "They must also be informed of their rights to rectification, erasure, restriction, objection, and to lodge a complaint with a supervisory authority, as well as the existence of any automated decision-making and meaningful information about its logic and consequences .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS11",
+   "claim": "Where data are transferred to a third country, the data subject has the right to be informed of the appropriate Article 46 safeguards .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS11",
+   "claim": "The controller must provide a copy of the personal data undergoing processing, in a commonly used electronic form if the request is made electronically; further copies may incur a reasonable fee .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS11",
+   "claim": "This right to a copy must not adversely affect the rights and freedoms of others .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS10",
+   "claim": "A Data Protection Impact Assessment (DPIA) is required prior to processing where a type of processing, in particular using new technologies and considering its nature, scope, context and purposes, is likely to result in a high risk to the rights and freedoms of natural persons .",
+   "entailed": true
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS10",
+   "claim": "It is specifically required in cases of: (a) systematic and extensive automated evaluation of personal aspects (including profiling) producing legal or similarly significant effects; (b) large-scale processing of special categories of data under Article 9(1) or criminal conviction data under Article 10; or (c) systematic monitoring of a publicly accessible area on a large scale .",
+   "entailed": true
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS10",
+   "claim": "Supervisory authorities also publish lists of processing operations subject to (or exempt from) the DPIA requirement .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS10",
+   "claim": "Where the DPIA indicates the processing would result in a high risk absent mitigation measures, the controller must additionally consult the supervisory authority beforehand .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS12",
+   "claim": "To transfer personal data to a third country using Standard Contractual Clauses (SCCs), the following is required:\n\n1.",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS12",
+   "claim": "**Absence of an adequacy decision**: SCCs are used where the Commission has not issued an adequacy decision under Article 45(3) .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS12",
+   "claim": "**Use of Commission- or supervisory-authority-adopted clauses**: The controller or processor must rely on either \"standard data protection clauses adopted by the Commission\" or \"standard data protection clauses adopted by a supervisory authority and approved by the Commission,\" in each case via the examination procedure under Article 93(2) .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS12",
+   "claim": "No specific supervisory authority authorisation is required when using these approved clauses .",
+   "entailed": true
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS12",
+   "claim": "**Appropriate safeguards plus enforceable rights and remedies**: The controller/processor must ensure appropriate safeguards are provided and that \"enforceable data subject rights and effective legal remedies for data subjects are available\" .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS12",
+   "claim": "**Compliance with general transfer principles**: All Chapter V conditions must be met so that the level of protection guaranteed by the GDPR is not undermined, including for any onward transfers .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS12",
+   "claim": "Note: Custom (ad hoc) contractual clauses \u2014 as distinct from approved SCCs \u2014 require authorisation from the competent supervisory authority under Article 46(3) .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS16",
+   "claim": "Under NIS2, essential and important entities must submit an early warning to the CSIRT or competent authority without undue delay and in any event within **24 hours** of becoming aware of the significant incident .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS14",
+   "claim": "When engaging a processor, the controller must use only processors providing sufficient guarantees to implement appropriate technical and organisational measures to meet the GDPR's requirements .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS14",
+   "claim": "The processing must be governed by a written contract (including electronic form) binding the processor to the controller, setting out the subject-matter, duration, nature and purpose of processing, the types of data and categories of data subjects, and the controller's obligations and rights .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS14",
+   "claim": "That contract must stipulate, in particular, that the processor: (a) processes data only on documented instructions from the controller; (b) ensures confidentiality commitments from authorised persons; (c) takes all security measures required under Article 32; (d) does not engage sub-processors without prior written authorisation; (e) assists the controller in responding to data subject rights requests; (f) assists with Articles 32\u201336 obligations; (g) deletes or returns data at the end of services; and (h) makes available information needed to demonstrate compliance and allows audits .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS14",
+   "claim": "Any sub-processor must be bound by the same data protection obligations, and the initial processor remains fully liable to the controller for the sub-processor's performance .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS14",
+   "claim": "Adherence to approved codes of conduct or certification mechanisms may help demonstrate sufficient guarantees .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS13",
+   "claim": "Under GDPR, data subjects have the general right not to be subject to decisions based solely on automated processing, including profiling, that produce legal or similarly significant effects on them .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS13",
+   "claim": "This prohibition does not apply where the decision is (a) necessary for entering into or performing a contract with the controller, (b) authorised by Union or Member State law with suitable safeguards, or (c) based on the data subject's explicit consent .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS13",
+   "claim": "In the contract and explicit-consent cases, the controller must implement suitable safeguards including, at minimum, the right to obtain human intervention, to express the data subject's point of view, and to contest the decision .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS13",
+   "claim": "Such decisions may not be based on special categories of personal data under Article 9(1) unless Article 9(2)(a) or (g) applies and suitable safeguards are in place .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS13",
+   "claim": "\"Profiling\" is defined as automated processing of personal data to evaluate personal aspects such as performance, economic situation, health, preferences, behaviour or location .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS15",
+   "claim": "Under NIS2, essential entities are drawn primarily from the \"sectors of high criticality\" listed in Annex I, where the entity exceeds the medium-sized enterprise ceiling (or otherwise qualifies under Article 3(1)) .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS15",
+   "claim": "These high-criticality sectors are: (1) Energy (electricity, district heating and cooling, oil, gas, hydrogen); (2) Transport (air, rail, water, road); (3) Banking; (4) Financial market infrastructures; (5) Health; (6) Drinking water; (7) Waste water; (8) Digital infrastructure; (9) ICT service management (B2B); (10) Public administration; and (11) Space .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS15",
+   "claim": "In addition, regardless of size, qualified trust service providers, TLD name registries, DNS service providers, and certain public administration entities are classified as essential; medium-sized providers of public electronic communications networks/services also qualify, as do entities identified as critical under Directive (EU) 2022/2557 .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS17",
+   "claim": "Cloud computing service providers fall within the scope of NIS2.",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS17",
+   "claim": "Article 2 applies the Directive to entities of a type referred to in Annex I or II that meet the medium-sized enterprise threshold and provide services in the Union .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS17",
+   "claim": "Article 26 expressly identifies \"cloud computing service providers\" as a category subject to the Directive, assigning jurisdiction to the Member State of their main establishment in the Union (or, if non-EU, requiring designation of a representative) .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS18",
+   "claim": "NIS2 imposes three main obligations on management bodies of essential and important entities: (1) they must approve the cybersecurity risk-management measures taken to comply with Article 21 and oversee their implementation; (2) they can be held liable for infringements of Article 21 by the entity, without prejudice to national liability rules for public institutions and officials; and (3) their members must follow training to gain sufficient knowledge and skills to identify risks and assess cybersecurity risk-management practices, and entities are encouraged to offer similar training to employees regularly .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS20",
+   "claim": "Manufacturers must provide security updates and handle vulnerabilities for the duration of the \"support period,\" which they determine based on factors such as expected use time, product nature, and user expectations .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS20",
+   "claim": "The support period must be at least five years, unless the product is expected to be in use for less than five years, in which case it corresponds to the expected use time .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS20",
+   "claim": "Additionally, once issued, each security update must remain available for a minimum of 10 years after issuance or for the remainder of the support period, whichever is longer .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS20",
+   "claim": "The Commission may also adopt delegated acts specifying minimum support periods for specific product categories .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS22",
+   "claim": "ISO/IEC 42001:2023 follows the harmonized high-level structure common to ISO management system standards.",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS22",
+   "claim": "It comprises clauses on context of the organization (Clause 4), leadership (Clause 5), planning (Clause 6) including AI risk assessment and AI risk treatment, support (Clause 7), operation (Clause 8) including AI system impact assessment, performance evaluation (Clause 9), and improvement (Clause 10) .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS22",
+   "claim": "Annex A provides reference control objectives and controls covering areas such as data governance, AI system life cycle, third-party and customer relationships, and responsible use of AI .",
+   "entailed": true
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS22",
+   "claim": "It is designed to operate alongside related standards like ISO/IEC 27001 and ISO 9001 .",
+   "entailed": true
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS19",
+   "claim": "# Essential Cybersecurity Requirements under the CRA\n\nThe CRA's essential cybersecurity requirements are set out in Annex I and fall into two parts, applicable on the basis of a manufacturer's risk assessment under Article 13(2) .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS19",
+   "claim": "## Part I \u2013 Product Properties \n\nProducts with digital elements must be designed to ensure an appropriate level of cybersecurity based on risk.",
+   "entailed": true
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS19",
+   "claim": "Specifically, they must:\n\n- Be placed on the market **without known exploitable vulnerabilities** and with a **secure-by-default configuration** (resettable to original state);\n- Allow vulnerabilities to be addressed via **security updates** (with automatic updates by default where applicable, plus opt-out and postpone options);\n- Provide **protection against unauthorised access** (authentication, identity/access management) and report on such access;\n- Ensure **confidentiality** (e.g., state-of-the-art encryption at rest/in transit) and **integrity** of data, commands, programs and configurations;\n- Apply **data minimisation** (process only data adequate, relevant and necessary);\n- Protect **availability** of essential functions, including resilience against DoS attacks, and minimise negative impact on other devices/networks;\n- **Limit attack surfaces** and external interfaces, and apply **exploitation mitigation** techniques;\n- Provide **security logging/monitoring** (with user opt-out); and\n- Enable users to **securely delete data and settings** and securely transfer them where applicable.",
+   "entailed": true
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS19",
+   "claim": "## Part II \u2013 Vulnerability Handling \n\nManufacturers must:\n\n1.",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS19",
+   "claim": "Identify and document vulnerabilities and components, including a **software bill of materials (S",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS21",
+   "claim": "For important products with digital elements, the CRA differentiates by class:\n\n**Class I** (Article 32(2)): If the manufacturer has not applied (or only partly applied) harmonised standards, common specifications, or a European cybersecurity certification scheme at assurance level at least \"substantial\", it must use either (a) EU-type examination (module B) followed by conformity to type based on internal production control (module C), or (b) full quality assurance (module H) .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS21",
+   "claim": "Otherwise, the general routes in Article 32(1) remain available .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS21",
+   "claim": "**Class II** (Article 32(3)): The manufacturer must use one of: (a) module B + module C; (b) module H; or (c) where available and applicable, a European cybersecurity certification scheme under Article 27(9) at assurance level at least \"substantial\" pursuant to Regulation (EU) 2019/881 .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS21",
+   "claim": "The procedural details for modules B, C and H are set out in Annex VIII Parts II\u2013IV .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS23",
+   "claim": "ISO/IEC 42001 adopts the harmonized high-level structure common to ISO management system standards, with the standard clauses 4\u201310 covering context, leadership, planning, support, operation, performance evaluation, and improvement .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS23",
+   "claim": "This structural alignment is shared with ISO/IEC 27001:2022, which follows the same harmonized high-level structure .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS23",
+   "claim": "ISO/IEC 42001 is explicitly intended to operate alongside other management system standards such as ISO/IEC 27001 for information security and ISO 9001 for quality, enabling integrated implementation .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS23",
+   "claim": "It is also expected to underpin conformity assessment work referenced by the EU AI Act .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS24",
+   "claim": "Annex A of ISO/IEC 27001:2022 is a normative reference to the information security controls in ISO/IEC 27002:2022, restructured into four themes: Organizational, People, Physical, and Technological .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "IS24",
+   "claim": "It contains 93 controls in total, reduced from 114 in the 2013 edition .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST31",
+   "claim": "Under ISO/IEC 27001:2022, an ISMS follows the harmonized high-level structure common to ISO management system standards, with mandatory clauses 4 through 10: context of the organization, leadership, planning, support, operation, performance evaluation, and improvement .",
+   "entailed": true
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST31",
+   "claim": "The standard also includes requirements for the assessment and treatment of information security risks, with the risk management process aligned to ISO 31000 .",
+   "entailed": true
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST31",
+   "claim": "Annex A is a normative reference to the controls in ISO/IEC 27002:2022, restructured into four themes \u2014 Organizational, People, Physical, and Technological \u2014 comprising 93 controls (reduced from 114 in the 2013 edition) .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST32",
+   "claim": "Per , ISO/IEC 27001:2022 specifies the requirements for an Information Security Management System (ISMS), while its Annex A serves as a normative reference to the information security controls set out in ISO/IEC 27002:2022.",
+   "entailed": true
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST32",
+   "claim": "ISO/IEC 27002:2022 structures these controls into four themes \u2014 Organizational, People, Physical, and Technological \u2014 totalling 93 controls (reduced from 114 in the 2013 edition) .",
+   "entailed": false
+  },
+  {
+   "system": "agentic_loop1",
+   "probe_id": "ST32",
+   "claim": "In effect, 27001 is the certifiable requirements standard, and 27002 provides the detailed control catalogue referenced normatively by 27001's Annex A.",
+   "entailed": false
+  }
+ ]
+}

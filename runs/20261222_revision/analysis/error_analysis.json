@@ -1,0 +1,534 @@
+{
+ "n_claims": 208,
+ "n_unsupported": 168,
+ "false_abstentions": [
+  {
+   "probe_id": "ST14",
+   "query": "What sanctions must Member States adopt for infringements of national provisions implementing EU data protection rules?",
+   "gold_in_kept": false,
+   "n_kept": 3,
+   "answer": "I do not have sufficient context to answer this question.\n\nThe provided passages address penalties under the Cyber Resilience Act (EU_CRA_2024_2847 Article 64) and the NIS2 Directive (EU_NIS2_2022_2555 Article 36), and an obligation-of-secrecy provision under the GDPR (EU_GDPR_2016_679 Article 90). "
+  },
+  {
+   "probe_id": "ST13",
+   "query": "Where a controller is not established in the Community but uses equipment situated in the territory of a Member State, what national law applies to the processing of personal data?",
+   "gold_in_kept": true,
+   "n_kept": 4,
+   "answer": "I do not have sufficient context to answer this question.\n\nThe question references the \"equipment\" criterion and the term \"Community,\" which were features of the prior Directive 95/46/EC regime. The GDPR's territorial scope rules in [EU_GDPR_2016_679 Article 3] do not use an \"equipment situated in t"
+  },
+  {
+   "probe_id": "ST19",
+   "query": "What lawful basis is required to process special categories of personal data?",
+   "gold_in_kept": false,
+   "n_kept": 2,
+   "answer": "I do not have sufficient context to answer this question.\n\nThe provided passages cover Article 6 (general lawfulness of processing) and Article 5 (principles), but neither addresses the specific conditions required under Article 9 GDPR for processing **special categories** of personal data. Article "
+  },
+  {
+   "probe_id": "ST23",
+   "query": "What penalties must Member States lay down for operators of essential services that fail to comply with cybersecurity obligations, and what criteria govern those penalties?",
+   "gold_in_kept": false,
+   "n_kept": 3,
+   "answer": "I do not have sufficient context to answer this question.\n\nThe provided context covers NIS2 governance (Article 20) and risk-management measures (Article 21), but does not include the NIS2 penalties provision applicable to operators/essential entities. The only penalties passage available is [EU_CRA"
+  },
+  {
+   "probe_id": "ST26",
+   "query": "Are digital service providers covered by the EU NIS regime?",
+   "gold_in_kept": false,
+   "n_kept": 1,
+   "answer": "I do not have sufficient context to answer this question."
+  },
+  {
+   "probe_id": "ST27",
+   "query": "What requirements apply to digital service providers offering online marketplace, online search engine, or cloud computing services?",
+   "gold_in_kept": false,
+   "n_kept": 2,
+   "answer": "I do not have sufficient context to answer this question.\n\nThe provided context concerns the EU Cyber Resilience Act (Regulation 2024/2847), which addresses cybersecurity requirements for products with digital elements [EU_CRA_2024_2847 Article 1] [EU_CRA_2024_2847 Article 6]. It does not contain pr"
+  },
+  {
+   "probe_id": "IS02",
+   "query": "What information must a provider include in technical documentation for a high-risk AI system?",
+   "gold_in_kept": false,
+   "n_kept": 2,
+   "answer": "I do not have sufficient context to answer this question.\n\nThe provided passages cover transparency/instructions for use (Article 13) and cooperation with competent authorities (Article 21), but neither specifies the contents of the **technical documentation** for a high-risk AI system (which is gov"
+  },
+  {
+   "probe_id": "IS07",
+   "query": "What obligations apply to providers of general-purpose AI models that do not present systemic risk?",
+   "gold_in_kept": false,
+   "n_kept": 5,
+   "answer": "I do not have sufficient context to answer this question.\n\nThe provided passages address obligations for providers of general-purpose AI models *with* systemic risk (Article 55), classification criteria (Article 51), notification procedures (Article 52), and Commission enforcement powers (Articles 9"
+  }
+ ],
+ "sample": [
+  {
+   "probe_id": "ST07",
+   "query": "What are the obligations for testing high-risk AI systems in real-world conditions outside AI regulatory sandboxes?",
+   "claim": "- Obtain **informed consent** from subjects per Article 61 (with a narrow law-enforcement exception requiring no negative effects and deletion of personal data) .",
+   "premise_len": 10285,
+   "entailing_chunks": [],
+   "chunks": [
+    {
+     "id": "EU_AIA_REG_2024_1689::0060::Article_60_Testing_of_high-risk_AI_systems_in_real_world_con",
+     "text": "1. Testing of high-risk AI systems in real world conditions outside AI regulatory sandboxes may be conducted by providers or prospective providers of high-risk AI systems listed in Annex III, in accordance with this Article and the real-world testing plan referred to in this Article, without prejudice to the prohibitions under Article 5. The Commission shall, by means of implementing acts, specify the detailed elements of the real-world testing plan. Those implementing acts shall be adopted in accordance with the examination procedure referred to in Article 98(2). This paragraph shall be without prejudice to Union or national law on the testing in real world conditions of high-risk AI systems related to products covered by Union harmonisation legislation listed in Annex I. 2. Providers or prospective providers may conduct testing of high-risk AI systems referred to in Annex III in real world conditions at any time before the placing on the market or the putting into service of the AI system on their own or in partnership with one or more deployers or prospective deployers. 3. The testing of high-risk AI systems in real world conditions under this Article shall be without prejudice "
+    },
+    {
+     "id": "EU_AIA_REG_2024_1689::0042::Article_42_Presumption_of_conformity_with_certain_requiremen",
+     "text": "1. High-risk AI systems that have been trained and tested on data reflecting the specific geographical, behavioural, contextual or functional setting within which they are intended to be used shall be presumed to comply with the relevant requirements laid down in Article 10(4). 2. High-risk AI systems that have been certified or for which a statement of conformity has been issued under a cybersecurity scheme pursuant to Regulation (EU) 2019/881 and the references of which have been published in the Official Journal of the European Union shall be presumed to comply with the cybersecurity requirements set out in Article 15 of this Regulation in so far as the cybersecurity certificate or statement of conformity or parts thereof cover those requirements."
+    },
+    {
+     "id": "EU_AIA_REG_2024_1689::0076::Article_76_Supervision_of_testing_in_real_world_conditions_b",
+     "text": "1. Market surveillance authorities shall have competences and powers to ensure that testing in real world conditions is in accordance with this Regulation. 2. Where testing in real world conditions is conducted for AI systems that are supervised within an AI regulatory sandbox under Article 58, the market surveillance authorities shall verify the compliance with Article 60 as part of their supervisory role for the AI regulatory sandbox. Those authorities may, as appropriate, allow the testing in real world conditions to be conducted by the provider or prospective provider, in derogation from the conditions set out in Article 60(4), points (f) and (g). 3. Where a market surveillance authority has been informed by the prospective provider, the provider or any third party of a serious incident or has other grounds for considering that the conditions set out in Articles 60 and 61 are not met, it may take either of the following decisions on its territory, as appropriate: (a) to suspend or terminate the testing in real world conditions; (b) to require the provider or prospective provider and the deployer or prospective deployer to modify any aspect of the testing in real world condition"
+    }
+   ]
+  },
+  {
+   "probe_id": "ST10",
+   "query": "What is the role of notified bodies in the AI Act conformity assessment ecosystem?",
+   "claim": "In carrying out assessments, they must calibrate their approach to the provider's size and the system's complexity (notably to ease burdens on SMEs) while preserving the required rigour, and must share documentation with the notifying authority for oversight .",
+   "premise_len": 5961,
+   "entailing_chunks": [
+    "EU_AIA_REG_2024_1689::0034::Article_34_Operational_obligations_of_notified_bodies"
+   ],
+   "chunks": [
+    {
+     "id": "EU_AIA_REG_2024_1689::0034::Article_34_Operational_obligations_of_notified_bodies",
+     "text": "1. Notified bodies shall verify the conformity of high-risk AI systems in accordance with the conformity assessment procedures set out in Article 43. 2. Notified bodies shall avoid unnecessary burdens for providers when performing their activities, and take due account of the size of the provider, the sector in which it operates, its structure and the degree of complexity of the high-risk AI system concerned, in particular in view of minimising administrative burdens and compliance costs for micro- and small enterprises within the meaning of Recommendation 2003/361/EC. The notified body shall, nevertheless, respect the degree of rigour and the level of protection required for the compliance of the high-risk AI system with the requirements of this Regulation. 3. Notified bodies shall make available and submit upon request all relevant documentation, including the providers\u2019 documentation, to the notifying authority referred to in Article 28 to allow that authority to conduct its assessment, designation, notification and monitoring activities, and to facilitate the assessment outlined in this Section."
+    },
+    {
+     "id": "EU_AIA_REG_2024_1689::0031::Article_31_Requirements_relating_to_notified_bodies",
+     "text": "1. A notified body shall be established under the national law of a Member State and shall have legal personality. 2. Notified bodies shall satisfy the organisational, quality management, resources and process requirements that are necessary to fulfil their tasks, as well as suitable cybersecurity requirements. 3. The organisational structure, allocation of responsibilities, reporting lines and operation of notified bodies shall ensure confidence in their performance, and in the results of the conformity assessment activities that the notified bodies conduct. 4. Notified bodies shall be independent of the provider of a high-risk AI system in relation to which they perform conformity assessment activities. Notified bodies shall also be independent of any other operator having an economic interest in high-risk AI systems assessed, as well as of any competitors of the provider. This shall not preclude the use of assessed high-risk AI systems that are necessary for the operations of the conformity assessment body, or the use of such high-risk AI systems for personal purposes. 5. Neither a conformity assessment body, its top-level management nor the personnel responsible for carrying ou"
+    },
+    {
+     "id": "EU_AIA_REG_2024_1689::0038::Article_38_Coordination_of_notified_bodies",
+     "text": "1. The Commission shall ensure that, with regard to high-risk AI systems, appropriate coordination and cooperation between notified bodies active in the conformity assessment procedures pursuant to this Regulation are put in place and properly operated in the form of a sectoral group of notified bodies. 2. Each notifying authority shall ensure that the bodies notified by it participate in the work of a group referred to in paragraph 1, directly or through designated representatives. 3. The Commission shall provide for the exchange of knowledge and best practices between notifying authorities."
+    }
+   ]
+  },
+  {
+   "probe_id": "ST09",
+   "query": "What is the role of the European Artificial Intelligence Board, including its composition and tasks?",
+   "claim": "The Board is chaired by a Member State representative, with the AI Office providing the secretariat .",
+   "premise_len": 3862,
+   "entailing_chunks": [],
+   "chunks": [
+    {
+     "id": "EU_AIA_REG_2024_1689::0065::Article_65_Establishment_and_structure_of_the_European_Artif",
+     "text": "1. A European Artificial Intelligence Board (the \u2018Board\u2019) is hereby established. 2. The Board shall be composed of one representative per Member State. The European Data Protection Supervisor shall participate as observer. The AI Office shall also attend the Board\u2019s meetings, without taking part in the votes. Other national and Union authorities, bodies or experts may be invited to the meetings by the Board on a case by case basis, where the issues discussed are of relevance for them. 3. Each representative shall be designated by their Member State for a period of three years, renewable once. 4. Member States shall ensure that their representatives on the Board: (a) have the relevant competences and powers in their Member State so as to contribute actively to the achievement of the Board\u2019s tasks referred to in Article 66; (b) are designated as a single contact point vis-\u00e0-vis the Board and, where appropriate, taking into account Member States\u2019 needs, as a single contact point for stakeholders; (c) are empowered to facilitate consistency and coordination between national competent authorities in their Member State as regards the implementation of this Regulation, including through t"
+    },
+    {
+     "id": "EU_AIA_REG_2024_1689::0084::Article_84_Union_AI_testing_support_structures",
+     "text": "1. The Commission shall designate one or more Union AI testing support structures to perform the tasks listed under Article 21(6) of Regulation (EU) 2019/1020 in the area of AI. 2. Without prejudice to the tasks referred to in paragraph 1, Union AI testing support structures shall also provide independent technical or scientific advice at the request of the Board, the Commission, or of market surveillance authorities."
+    },
+    {
+     "id": "EU_AIA_REG_2024_1689::0110::Article_110_Amendment_to_Directive_(EU)_2020_1828",
+     "text": "In Annex I to Directive (EU) 2020/1828 of the European Parliament and of the Council ( 58 ) , the following point is added: \u2018(68) Regulation (EU) 2024/1689 of the European Parliament and of the Council of 13 June 2024 laying down harmonised rules on artificial intelligence and amending Regulations (EC) No 300/2008, (EU) No 167/2013, (EU) No 168/2013, (EU) 2018/858, (EU) 2018/1139 and (EU) 2019/2144 and Directives 2014/90/EU, (EU) 2016/797 and (EU) 2020/1828 (Artificial Intelligence Act) ( OJ L, 2024/1689, 12.7.2024, ELI: http://data.europa.eu/eli/reg/2024/1689/oj ).\u2019."
+    }
+   ]
+  },
+  {
+   "probe_id": "ST15",
+   "query": "What confidentiality and security obligations apply to any person acting under the authority of the controller who has access to personal data?",
+   "claim": "While the context provided focuses primarily on processors, Article 28 requires that the processor \"ensures that persons authorised to process the personal data have committed themselves to confidentiality or are under an appropriate statutory obligation of confidentiality\" .",
+   "premise_len": 10871,
+   "entailing_chunks": [],
+   "chunks": [
+    {
+     "id": "EU_GDPR_2016_679::0028::Article_28_Processor",
+     "text": "1. Where processing is to be carried out on behalf of a controller, the controller shall use only processors providing sufficient guarantees to implement appropriate technical and organisational measures in such a manner that processing will meet the requirements of this Regulation and ensure the protection of the rights of the data subject. 2. The processor shall not engage another processor without prior specific or general written authorisation of the controller. In the case of general written authorisation, the processor shall inform the controller of any intended changes concerning the addition or replacement of other processors, thereby giving the controller the opportunity to object to such changes. 3. Processing by a processor shall be governed by a contract or other legal act under Union or Member State law, that is binding on the processor with regard to the controller and that sets out the subject-matter and duration of the processing, the nature and purpose of the processing, the type of personal data and categories of data subjects and the obligations and rights of the controller. That contract or other legal act shall stipulate, in particular, that the processor: (a) "
+    },
+    {
+     "id": "EU_GDPR_2016_679::0038::Article_38_Position_of_the_data_protection_officer",
+     "text": "1. The controller and the processor shall ensure that the data protection officer is involved, properly and in a timely manner, in all issues which relate to the protection of personal data. 2. The controller and processor shall support the data protection officer in performing the tasks referred to in Article 39 by providing resources necessary to carry out those tasks and access to personal data and processing operations, and to maintain his or her expert knowledge. 3. The controller and processor shall ensure that the data protection officer does not receive any instructions regarding the exercise of those tasks. He or she shall not be dismissed or penalised by the controller or the processor for performing his tasks. The data protection officer shall directly report to the highest management level of the controller or the processor. 4. Data subjects may contact the data protection officer with regard to all issues related to processing of their personal data and to the exercise of their rights under this Regulation. 5. The data protection officer shall be bound by secrecy or confidentiality concerning the performance of his or her tasks, in accordance with Union or Member State"
+    },
+    {
+     "id": "EU_GDPR_2016_679::0013::Article_13_Information_to_be_provided_where_personal_data_ar",
+     "text": "1. Where personal data relating to a data subject are collected from the data subject, the controller shall, at the time when personal data are obtained, provide the data subject with all of the following information: (a) the identity and the contact details of the controller and, where applicable, of the controller's representative; (b) the contact details of the data protection officer, where applicable; (c) the purposes of the processing for which the personal data are intended as well as the legal basis for the processing; (d) where the processing is based on point (f) of Article 6(1), the legitimate interests pursued by the controller or by a third party; (e) the recipients or categories of recipients of the personal data, if any; (f) where applicable, the fact that the controller intends to transfer personal data to a third country or international organisation and the existence or absence of an adequacy decision by the Commission, or in the case of transfers referred to in Article 46 or 47, or the second subparagraph of Article 49(1), reference to the appropriate or suitable safeguards and the means by which to obtain a copy of them or where they have been made available. 2."
+    },
+    {
+     "id": "EU_GDPR_2016_679::0090::Article_90_Obligations_of_secrecy",
+     "text": "1. Member States may adopt specific rules to set out the powers of the supervisory authorities laid down in points (e) and (f) of Article 58(1) in relation to controllers or processors that are subject, under Union or Member State law or rules established by national competent bodies, to an obligation of professional secrecy or other equivalent obligations of secrecy where this is necessary and proportionate to reconcile the right of the protection of personal data with the obligation of secrecy. Those rules shall apply only with regard to personal data which the controller or processor has received as a result of or has obtained in an activity covered by that obligation of secrecy. 2. Each Member State shall notify to the Commission the rules adopted pursuant to paragraph 1, by 25 May 2018 and, without delay, any subsequent amendment affecting them."
+    }
+   ]
+  },
+  {
+   "probe_id": "ST18",
+   "query": "What mechanism allows transfers of personal data to a third country with an adequate level of protection?",
+   "claim": "Specifically, the Commission may decide, by implementing act, that a third country, a territory, one or more specified sectors within that country, or an international organisation ensures an adequate level of protection .",
+   "premise_len": 9204,
+   "entailing_chunks": [],
+   "chunks": [
+    {
+     "id": "EU_GDPR_2016_679::0045::Article_45_Transfers_on_the_basis_of_an_adequacy_decision",
+     "text": "1. A transfer of personal data to a third country or an international organisation may take place where the Commission has decided that the third country, a territory or one or more specified sectors within that third country, or the international organisation in question ensures an adequate level of protection. Such a transfer shall not require any specific authorisation. 2. When assessing the adequacy of the level of protection, the Commission shall, in particular, take account of the following elements: (a) the rule of law, respect for human rights and fundamental freedoms, relevant legislation, both general and sectoral, including concerning public security, defence, national security and criminal law and the access of public authorities to personal data, as well as the implementation of such legislation, data protection rules, professional rules and security measures, including rules for the onward transfer of personal data to another third country or international organisation which are complied with in that country or international organisation, case-law, as well as effective and enforceable data subject rights and effective administrative and judicial redress for the data s"
+    },
+    {
+     "id": "EU_GDPR_2016_679::0050::Article_50_International_cooperation_for_the_protection_of_p",
+     "text": "In relation to third countries and international organisations, the Commission and supervisory authorities shall take appropriate steps to: (a) develop international cooperation mechanisms to facilitate the effective enforcement of legislation for the protection of personal data; (b) provide international mutual assistance in the enforcement of legislation for the protection of personal data, including through notification, complaint referral, investigative assistance and information exchange, subject to appropriate safeguards for the protection of personal data and other fundamental rights and freedoms; (c) engage relevant stakeholders in discussion and activities aimed at furthering international cooperation in the enforcement of legislation for the protection of personal data; (d) promote the exchange and documentation of personal data protection legislation and practice, including on jurisdictional conflicts with third countries."
+    },
+    {
+     "id": "EU_GDPR_2016_679::0046::Article_46_Transfers_subject_to_appropriate_safeguards",
+     "text": "1. In the absence of a decision pursuant to Article 45(3), a controller or processor may transfer personal data to a third country or an international organisation only if the controller or processor has provided appropriate safeguards, and on condition that enforceable data subject rights and effective legal remedies for data subjects are available. 2. The appropriate safeguards referred to in paragraph 1 may be provided for, without requiring any specific authorisation from a supervisory authority, by: (a) a legally binding and enforceable instrument between public authorities or bodies; (b) binding corporate rules in accordance with Article 47; (c) standard data protection clauses adopted by the Commission in accordance with the examination procedure referred to in Article 93(2); (d) standard data protection clauses adopted by a supervisory authority and approved by the Commission pursuant to the examination procedure referred to in Article 93(2); (e) an approved code of conduct pursuant to Article 40 together with binding and enforceable commitments of the controller or processor in the third country to apply the appropriate safeguards, including as regards data subjects' right"
+    },
+    {
+     "id": "EU_GDPR_2016_679::0044::Article_44_General_principle_for_transfers",
+     "text": "Any transfer of personal data which are undergoing processing or are intended for processing after transfer to a third country or to an international organisation shall take place only if, subject to the other provisions of this Regulation, the conditions laid down in this Chapter are complied with by the controller and processor, including for onward transfers of personal data from the third country or an international organisation to another third country or to another international organisation. All provisions in this Chapter shall be applied in order to ensure that the level of protection of natural persons guaranteed by this Regulation is not undermined."
+    }
+   ]
+  },
+  {
+   "probe_id": "ST22",
+   "query": "What is the deadline for notifying significant incidents to the competent authority?",
+   "claim": "Specify which regime applies to your case.",
+   "premise_len": 14834,
+   "entailing_chunks": [],
+   "chunks": [
+    {
+     "id": "EU_NIS2_2022_2555::0023::Article_23_Reporting_obligations",
+     "text": "1. Each Member State shall ensure that essential and important entities notify, without undue delay, its CSIRT or, where applicable, its competent authority in accordance with paragraph 4 of any incident that has a significant impact on the provision of their services as referred to in paragraph 3 (significant incident). Where appropriate, entities concerned shall notify, without undue delay, the recipients of their services of significant incidents that are likely to adversely affect the provision of those services. Each Member State shall ensure that those entities report, inter alia, any information enabling the CSIRT or, where applicable, the competent authority to determine any cross-border impact of the incident. The mere act of notification shall not subject the notifying entity to increased liability. Where the entities concerned notify the competent authority of a significant incident under the first subparagraph, the Member State shall ensure that that competent authority forwards the notification to the CSIRT upon receipt. In the case of a cross-border or cross-sectoral significant incident, Member States shall ensure that their single points of contact are provided in d"
+    },
+    {
+     "id": "EU_NIS2_2022_2555::0013::Article_13_Cooperation_at_national_level",
+     "text": "1. Where they are separate, the competent authorities, the single point of contact and the CSIRTs of the same Member State shall cooperate with each other with regard to the fulfilment of the obligations laid down in this Directive. 2. Member States shall ensure that their CSIRTs or, where applicable, their competent authorities, receive notifications of significant incidents pursuant to Article 23, and incidents, cyber threats and near misses pursuant to Article 30. 3. Member States shall ensure that their CSIRTs or, where applicable, their competent authorities inform their single points of contact of notifications of incidents, cyber threats and near misses submitted pursuant to this Directive. 4. In order to ensure that the tasks and obligations of the competent authorities, the single points of contact and the CSIRTs are carried out effectively, Member States shall, to the extent possible, ensure appropriate cooperation between those bodies and law enforcement authorities, data protection authorities, the national authorities under Regulations (EC) No 300/2008 and (EU) 2018/1139, the supervisory bodies under Regulation (EU) No 910/2014, the competent authorities under Regulati"
+    },
+    {
+     "id": "EU_AIA_REG_2024_1689::0073::Article_73_Reporting_of_serious_incidents",
+     "text": "1. Providers of high-risk AI systems placed on the Union market shall report any serious incident to the market surveillance authorities of the Member States where that incident occurred. 2. The report referred to in paragraph 1 shall be made immediately after the provider has established a causal link between the AI system and the serious incident or the reasonable likelihood of such a link, and, in any event, not later than 15 days after the provider or, where applicable, the deployer, becomes aware of the serious incident. The period for the reporting referred to in the first subparagraph shall take account of the severity of the serious incident. 3. Notwithstanding paragraph 2 of this Article, in the event of a widespread infringement or a serious incident as defined in Article 3, point (49)(b), the report referred to in paragraph 1 of this Article shall be provided immediately, and not later than two days after the provider or, where applicable, the deployer becomes aware of that incident. 4. Notwithstanding paragraph 2, in the event of the death of a person, the report shall be provided immediately after the provider or the deployer has established, or as soon as it suspects,"
+    }
+   ]
+  },
+  {
+   "probe_id": "ST28",
+   "query": "What information must operators of essential services provide about significant cross-border incidents?",
+   "claim": "- **Incident notification** within 72 hours, updating the early warning and giving an initial assessment of severity, impact, and available indicators of compromise .",
+   "premise_len": 8416,
+   "entailing_chunks": [],
+   "chunks": [
+    {
+     "id": "EU_NIS2_2022_2555::0023::Article_23_Reporting_obligations",
+     "text": "1. Each Member State shall ensure that essential and important entities notify, without undue delay, its CSIRT or, where applicable, its competent authority in accordance with paragraph 4 of any incident that has a significant impact on the provision of their services as referred to in paragraph 3 (significant incident). Where appropriate, entities concerned shall notify, without undue delay, the recipients of their services of significant incidents that are likely to adversely affect the provision of those services. Each Member State shall ensure that those entities report, inter alia, any information enabling the CSIRT or, where applicable, the competent authority to determine any cross-border impact of the incident. The mere act of notification shall not subject the notifying entity to increased liability. Where the entities concerned notify the competent authority of a significant incident under the first subparagraph, the Member State shall ensure that that competent authority forwards the notification to the CSIRT upon receipt. In the case of a cross-border or cross-sectoral significant incident, Member States shall ensure that their single points of contact are provided in d"
+    }
+   ]
+  },
+  {
+   "probe_id": "ST28",
+   "query": "What information must operators of essential services provide about significant cross-border incidents?",
+   "claim": "- If the incident is still ongoing at the final report stage, a **progress report** followed by a final report within one month of handling completion .",
+   "premise_len": 8416,
+   "entailing_chunks": [],
+   "chunks": [
+    {
+     "id": "EU_NIS2_2022_2555::0023::Article_23_Reporting_obligations",
+     "text": "1. Each Member State shall ensure that essential and important entities notify, without undue delay, its CSIRT or, where applicable, its competent authority in accordance with paragraph 4 of any incident that has a significant impact on the provision of their services as referred to in paragraph 3 (significant incident). Where appropriate, entities concerned shall notify, without undue delay, the recipients of their services of significant incidents that are likely to adversely affect the provision of those services. Each Member State shall ensure that those entities report, inter alia, any information enabling the CSIRT or, where applicable, the competent authority to determine any cross-border impact of the incident. The mere act of notification shall not subject the notifying entity to increased liability. Where the entities concerned notify the competent authority of a significant incident under the first subparagraph, the Member State shall ensure that that competent authority forwards the notification to the CSIRT upon receipt. In the case of a cross-border or cross-sectoral significant incident, Member States shall ensure that their single points of contact are provided in d"
+    }
+   ]
+  },
+  {
+   "probe_id": "ST35",
+   "query": "What changes did the most recent edition of ISO/IEC 27001 introduce relative to the prior edition?",
+   "claim": "While the mandatory clauses 4\u201310 retain the harmonized high-level management system structure, the principal change is in Annex A: it now references the controls of ISO/IEC 27002:2022, restructured into four themes \u2014 Organizational, People, Physical, and Technological \u2014 and reduced from 114 controls to 93 .",
+   "premise_len": 2994,
+   "entailing_chunks": [
+    "ISO_IEC_27001_2022::0001::Summary"
+   ],
+   "chunks": [
+    {
+     "id": "ISO_IEC_27001_2022::0001::Summary",
+     "text": "ISO/IEC 27001:2022 specifies the requirements for establishing, implementing, maintaining, and continually improving an Information Security Management System (ISMS). It includes requirements for the assessment and treatment of information security risks tailored to the needs of the organization. The 2022 edition is the third edition and cancels and replaces the second edition (ISO/IEC 27001:2013), which has been technically revised. The structure follows the harmonized high-level structure of ISO management system standards, with mandatory clauses 4 through 10 (context, leadership, planning, support, operation, performance evaluation, and improvement). Annex A is a normative reference to the information security controls in ISO/IEC 27002:2022, which were restructured into four themes (Organizational, People, Physical, Technological) totalling 93 controls (reduced from 114 in the 2013 edition). The risk management process aligns with ISO 31000."
+    },
+    {
+     "id": "ISO_IEC_42001_2023::0001::Summary",
+     "text": "ISO/IEC 42001:2023 specifies requirements and provides guidance for establishing, implementing, maintaining, and continually improving an Artificial Intelligence Management System (AIMS) within an organization. It is designed to be applicable to any organization, regardless of size, type, or sector, that provides or uses products or services utilizing AI systems. The standard adopts the high-level structure common to ISO management system standards, with clauses covering: context of the organization (Clause 4), leadership (Clause 5), planning (Clause 6) including AI risk assessment and AI risk treatment, support (Clause 7), operation (Clause 8) including AI system impact assessment, performance evaluation (Clause 9), and improvement (Clause 10). Annex A provides reference control objectives and controls across categories such as data governance, AI system life cycle, third-party and customer relationships, and the responsible use of AI. The standard is intended to operate alongside other management system standards such as ISO/IEC 27001 for information security and ISO 9001 for quality, and is expected to underpin conformity assessment work referenced by the EU AI Act."
+    },
+    {
+     "id": "EU_AIA_REG_2024_1689::0104::Article_104_Amendment_to_Regulation_(EU)_No_168_2013",
+     "text": "In Article 22(5) of Regulation (EU) No 168/2013, the following subparagraph is added: \u2018When adopting delegated acts pursuant to the first subparagraph concerning Artificial Intelligence systems which are safety components within the meaning of Regulation (EU) 2024/1689 of the European Parliament and of the Council ( * ) , the requirements set out in Chapter III, Section 2, of that Regulation shall be taken into account."
+    },
+    {
+     "id": "EU_AIA_REG_2024_1689::0103::Article_103_Amendment_to_Regulation_(EU)_No_167_2013",
+     "text": "In Article 17(5) of Regulation (EU) No 167/2013, the following subparagraph is added: \u2018When adopting delegated acts pursuant to the first subparagraph concerning artificial intelligence systems which are safety components within the meaning of Regulation (EU) 2024/1689 of the European Parliament and of the Council ( * ) , the requirements set out in Chapter III, Section 2, of that Regulation shall be taken into account."
+    }
+   ]
+  },
+  {
+   "probe_id": "IS04",
+   "query": "What incidents must providers report under the EU AI Act?",
+   "claim": "Additionally, providers who consider their high-risk AI system to be non-conforming, or which presents a risk under Article 79(1), must inform market surveillance authorities (and, where applicable, the notified body), describing the non-compliance and corrective actions .",
+   "premise_len": 7578,
+   "entailing_chunks": [],
+   "chunks": [
+    {
+     "id": "EU_AIA_REG_2024_1689::0073::Article_73_Reporting_of_serious_incidents",
+     "text": "1. Providers of high-risk AI systems placed on the Union market shall report any serious incident to the market surveillance authorities of the Member States where that incident occurred. 2. The report referred to in paragraph 1 shall be made immediately after the provider has established a causal link between the AI system and the serious incident or the reasonable likelihood of such a link, and, in any event, not later than 15 days after the provider or, where applicable, the deployer, becomes aware of the serious incident. The period for the reporting referred to in the first subparagraph shall take account of the severity of the serious incident. 3. Notwithstanding paragraph 2 of this Article, in the event of a widespread infringement or a serious incident as defined in Article 3, point (49)(b), the report referred to in paragraph 1 of this Article shall be provided immediately, and not later than two days after the provider or, where applicable, the deployer becomes aware of that incident. 4. Notwithstanding paragraph 2, in the event of the death of a person, the report shall be provided immediately after the provider or the deployer has established, or as soon as it suspects,"
+    },
+    {
+     "id": "EU_AIA_REG_2024_1689::0016::Article_16_Obligations_of_providers_of_high-risk_AI_systems",
+     "text": "Providers of high-risk AI systems shall: (a) ensure that their high-risk AI systems are compliant with the requirements set out in Section 2; (b) indicate on the high-risk AI system or, where that is not possible, on its packaging or its accompanying documentation, as applicable, their name, registered trade name or registered trade mark, the address at which they can be contacted; (c) have a quality management system in place which complies with Article 17; (d) keep the documentation referred to in Article 18; (e) when under their control, keep the logs automatically generated by their high-risk AI systems as referred to in Article 19; (f) ensure that the high-risk AI system undergoes the relevant conformity assessment procedure as referred to in Article 43, prior to its being placed on the market or put into service; (g) draw up an EU declaration of conformity in accordance with Article 47; (h) affix the CE marking to the high-risk AI system or, where that is not possible, on its packaging or its accompanying documentation, to indicate conformity with this Regulation, in accordance with Article 48; (i) comply with the registration obligations referred to in Article 49(1); (j) tak"
+    },
+    {
+     "id": "EU_AIA_REG_2024_1689::0020::Article_20_Corrective_actions_and_duty_of_information",
+     "text": "1. Providers of high-risk AI systems which consider or have reason to consider that a high-risk AI system that they have placed on the market or put into service is not in conformity with this Regulation shall immediately take the necessary corrective actions to bring that system into conformity, to withdraw it, to disable it, or to recall it, as appropriate. They shall inform the distributors of the high-risk AI system concerned and, where applicable, the deployers, the authorised representative and importers accordingly. 2. Where the high-risk AI system presents a risk within the meaning of Article 79(1) and the provider becomes aware of that risk, it shall immediately investigate the causes, in collaboration with the reporting deployer, where applicable, and inform the market surveillance authorities competent for the high-risk AI system concerned and, where applicable, the notified body that issued a certificate for that high-risk AI system in accordance with Article 44, in particular, of the nature of the non-compliance and of any relevant corrective action taken."
+    },
+    {
+     "id": "EU_AIA_REG_2024_1689::0021::Article_21_Cooperation_with_competent_authorities",
+     "text": "1. Providers of high-risk AI systems shall, upon a reasoned request by a competent authority, provide that authority all the information and documentation necessary to demonstrate the conformity of the high-risk AI system with the requirements set out in Section 2, in a language which can be easily understood by the authority in one of the official languages of the institutions of the Union as indicated by the Member State concerned. 2. Upon a reasoned request by a competent authority, providers shall also give the requesting competent authority, as applicable, access to the automatically generated logs of the high-risk AI system referred to in Article 12(1), to the extent such logs are under their control. 3. Any information obtained by a competent authority pursuant to this Article shall be treated in accordance with the confidentiality obligations set out in Article 78."
+    }
+   ]
+  },
+  {
+   "probe_id": "IS04",
+   "query": "What incidents must providers report under the EU AI Act?",
+   "claim": "For systems already subject to equivalent Union reporting obligations (e.g., medical devices under Regulations 2017/745 and 2017/746), the notification is limited to serious incidents under Article 3(49)(c) .",
+   "premise_len": 7578,
+   "entailing_chunks": [],
+   "chunks": [
+    {
+     "id": "EU_AIA_REG_2024_1689::0073::Article_73_Reporting_of_serious_incidents",
+     "text": "1. Providers of high-risk AI systems placed on the Union market shall report any serious incident to the market surveillance authorities of the Member States where that incident occurred. 2. The report referred to in paragraph 1 shall be made immediately after the provider has established a causal link between the AI system and the serious incident or the reasonable likelihood of such a link, and, in any event, not later than 15 days after the provider or, where applicable, the deployer, becomes aware of the serious incident. The period for the reporting referred to in the first subparagraph shall take account of the severity of the serious incident. 3. Notwithstanding paragraph 2 of this Article, in the event of a widespread infringement or a serious incident as defined in Article 3, point (49)(b), the report referred to in paragraph 1 of this Article shall be provided immediately, and not later than two days after the provider or, where applicable, the deployer becomes aware of that incident. 4. Notwithstanding paragraph 2, in the event of the death of a person, the report shall be provided immediately after the provider or the deployer has established, or as soon as it suspects,"
+    },
+    {
+     "id": "EU_AIA_REG_2024_1689::0016::Article_16_Obligations_of_providers_of_high-risk_AI_systems",
+     "text": "Providers of high-risk AI systems shall: (a) ensure that their high-risk AI systems are compliant with the requirements set out in Section 2; (b) indicate on the high-risk AI system or, where that is not possible, on its packaging or its accompanying documentation, as applicable, their name, registered trade name or registered trade mark, the address at which they can be contacted; (c) have a quality management system in place which complies with Article 17; (d) keep the documentation referred to in Article 18; (e) when under their control, keep the logs automatically generated by their high-risk AI systems as referred to in Article 19; (f) ensure that the high-risk AI system undergoes the relevant conformity assessment procedure as referred to in Article 43, prior to its being placed on the market or put into service; (g) draw up an EU declaration of conformity in accordance with Article 47; (h) affix the CE marking to the high-risk AI system or, where that is not possible, on its packaging or its accompanying documentation, to indicate conformity with this Regulation, in accordance with Article 48; (i) comply with the registration obligations referred to in Article 49(1); (j) tak"
+    },
+    {
+     "id": "EU_AIA_REG_2024_1689::0020::Article_20_Corrective_actions_and_duty_of_information",
+     "text": "1. Providers of high-risk AI systems which consider or have reason to consider that a high-risk AI system that they have placed on the market or put into service is not in conformity with this Regulation shall immediately take the necessary corrective actions to bring that system into conformity, to withdraw it, to disable it, or to recall it, as appropriate. They shall inform the distributors of the high-risk AI system concerned and, where applicable, the deployers, the authorised representative and importers accordingly. 2. Where the high-risk AI system presents a risk within the meaning of Article 79(1) and the provider becomes aware of that risk, it shall immediately investigate the causes, in collaboration with the reporting deployer, where applicable, and inform the market surveillance authorities competent for the high-risk AI system concerned and, where applicable, the notified body that issued a certificate for that high-risk AI system in accordance with Article 44, in particular, of the nature of the non-compliance and of any relevant corrective action taken."
+    },
+    {
+     "id": "EU_AIA_REG_2024_1689::0021::Article_21_Cooperation_with_competent_authorities",
+     "text": "1. Providers of high-risk AI systems shall, upon a reasoned request by a competent authority, provide that authority all the information and documentation necessary to demonstrate the conformity of the high-risk AI system with the requirements set out in Section 2, in a language which can be easily understood by the authority in one of the official languages of the institutions of the Union as indicated by the Member State concerned. 2. Upon a reasoned request by a competent authority, providers shall also give the requesting competent authority, as applicable, access to the automatically generated logs of the high-risk AI system referred to in Article 12(1), to the extent such logs are under their control. 3. Any information obtained by a competent authority pursuant to this Article shall be treated in accordance with the confidentiality obligations set out in Article 78."
+    }
+   ]
+  },
+  {
+   "probe_id": "IS13",
+   "query": "Under GDPR, what conditions apply to fully automated individual decision-making, including profiling?",
+   "claim": "This prohibition does not apply where the decision is (a) necessary for entering into or performing a contract with the controller, (b) authorised by Union or Member State law with suitable safeguards, or (c) based on the data subject's explicit consent .",
+   "premise_len": 13143,
+   "entailing_chunks": [
+    "EU_GDPR_2016_679::0022::Article_22_Automated_individual_decision-making,_including_p"
+   ],
+   "chunks": [
+    {
+     "id": "EU_GDPR_2016_679::0022::Article_22_Automated_individual_decision-making,_including_p",
+     "text": "1. The data subject shall have the right not to be subject to a decision based solely on automated processing, including profiling, which produces legal effects concerning him or her or similarly significantly affects him or her. 2. Paragraph 1 shall not apply if the decision: (a) is necessary for entering into, or performance of, a contract between the data subject and a data controller; (b) is authorised by Union or Member State law to which the controller is subject and which also lays down suitable measures to safeguard the data subject's rights and freedoms and legitimate interests; or (c) is based on the data subject's explicit consent. 3. In the cases referred to in points (a) and (c) of paragraph 2, the data controller shall implement suitable measures to safeguard the data subject's rights and freedoms and legitimate interests, at least the right to obtain human intervention on the part of the controller, to express his or her point of view and to contest the decision. 4. Decisions referred to in paragraph 2 shall not be based on special categories of personal data referred to in Article 9(1), unless point (a) or (g) of Article 9(2) applies and suitable measures to safegua"
+    },
+    {
+     "id": "EU_GDPR_2016_679::0021::Article_21_Right_to_object",
+     "text": "1. The data subject shall have the right to object, on grounds relating to his or her particular situation, at any time to processing of personal data concerning him or her which is based on point (e) or (f) of Article 6(1), including profiling based on those provisions. The controller shall no longer process the personal data unless the controller demonstrates compelling legitimate grounds for the processing which override the interests, rights and freedoms of the data subject or for the establishment, exercise or defence of legal claims. 2. Where personal data are processed for direct marketing purposes, the data subject shall have the right to object at any time to processing of personal data concerning him or her for such marketing, which includes profiling to the extent that it is related to such direct marketing. 3. Where the data subject objects to processing for direct marketing purposes, the personal data shall no longer be processed for such purposes. 4. At the latest at the time of the first communication with the data subject, the right referred to in paragraphs 1 and 2 shall be explicitly brought to the attention of the data subject and shall be presented clearly and s"
+    },
+    {
+     "id": "EU_GDPR_2016_679::0002::Article_2_Material_scope",
+     "text": "1. This Regulation applies to the processing of personal data wholly or partly by automated means and to the processing other than by automated means of personal data which form part of a filing system or are intended to form part of a filing system. 2. This Regulation does not apply to the processing of personal data: (a) in the course of an activity which falls outside the scope of Union law; (b) by the Member States when carrying out activities which fall within the scope of Chapter 2 of Title V of the TEU; (c) by a natural person in the course of a purely personal or household activity; (d) by competent authorities for the purposes of the prevention, investigation, detection or prosecution of criminal offences or the execution of criminal penalties, including the safeguarding against and the prevention of threats to public security. 3. For the processing of personal data by the Union institutions, bodies, offices and agencies, Regulation (EC) No 45/2001 applies. Regulation (EC) No 45/2001 and other Union legal acts applicable to such processing of personal data shall be adapted to the principles and rules of this Regulation in accordance with Article 98. 4. This Regulation shal"
+    },
+    {
+     "id": "EU_GDPR_2016_679::0004::Article_4_Definitions",
+     "text": "For the purposes of this Regulation: (1) \u2018personal data\u2019 means any information relating to an identified or identifiable natural person (\u2018data subject\u2019); an identifiable natural person is one who can be identified, directly or indirectly, in particular by reference to an identifier such as a name, an identification number, location data, an online identifier or to one or more factors specific to the physical, physiological, genetic, mental, economic, cultural or social identity of that natural person; (2) \u2018processing\u2019 means any operation or set of operations which is performed on personal data or on sets of personal data, whether or not by automated means, such as collection, recording, organisation, structuring, storage, adaptation or alteration, retrieval, consultation, use, disclosure by transmission, dissemination or otherwise making available, alignment or combination, restriction, erasure or destruction; (3) \u2018restriction of processing\u2019 means the marking of stored personal data with the aim of limiting their processing in the future; (4) \u2018profiling\u2019 means any form of automated processing of personal data consisting of the use of personal data to evaluate certain personal aspec"
+    }
+   ]
+  },
+  {
+   "probe_id": "IS17",
+   "query": "Are providers of cloud computing services in scope of NIS2?",
+   "claim": "Cloud computing service providers fall within the scope of NIS2.",
+   "premise_len": 9548,
+   "entailing_chunks": [],
+   "chunks": [
+    {
+     "id": "EU_NIS2_2022_2555::0002::Article_2_Scope",
+     "text": "1. This Directive applies to public or private entities of a type referred to in Annex I or II which qualify as medium-sized enterprises under Article 2 of the Annex to Recommendation 2003/361/EC, or exceed the ceilings for medium-sized enterprises provided for in paragraph 1 of that Article, and which provide their services or carry out their activities within the Union. Article 3(4) of the Annex to that Recommendation shall not apply for the purposes of this Directive. 2. Regardless of their size, this Directive also applies to entities of a type referred to in Annex I or II, where: (a) services are provided by: (i) providers of public electronic communications networks or of publicly available electronic communications services; (ii) trust service providers; (iii) top-level domain name registries and domain name system service providers; (b) the entity is the sole provider in a Member State of a service which is essential for the maintenance of critical societal or economic activities; (c) disruption of the service provided by the entity could have a significant impact on public safety, public security or public health; (d) disruption of the service provided by the entity could "
+    },
+    {
+     "id": "EU_NIS2_2022_2555::0026::Article_26_Jurisdiction_and_territoriality",
+     "text": "1. Entities falling within the scope of this Directive shall be considered to fall under the jurisdiction of the Member State in which they are established, except in the case of: (a) providers of public electronic communications networks or providers of publicly available electronic communications services, which shall be considered to fall under the jurisdiction of the Member State in which they provide their services; (b) DNS service providers, TLD name registries, entities providing domain name registration services, cloud computing service providers, data centre service providers, content delivery network providers, managed service providers, managed security service providers, as well as providers of online marketplaces, of online search engines or of social networking services platforms, which shall be considered to fall under the jurisdiction of the Member State in which they have their main establishment in the Union under paragraph 2; (c) public administration entities, which shall be considered to fall under the jurisdiction of the Member State which established them. 2. For the purposes of this Directive, an entity as referred to in paragraph 1, point (b), shall be cons"
+    },
+    {
+     "id": "ISO_IEC_27001_2022::0001::Summary",
+     "text": "ISO/IEC 27001:2022 specifies the requirements for establishing, implementing, maintaining, and continually improving an Information Security Management System (ISMS). It includes requirements for the assessment and treatment of information security risks tailored to the needs of the organization. The 2022 edition is the third edition and cancels and replaces the second edition (ISO/IEC 27001:2013), which has been technically revised. The structure follows the harmonized high-level structure of ISO management system standards, with mandatory clauses 4 through 10 (context, leadership, planning, support, operation, performance evaluation, and improvement). Annex A is a normative reference to the information security controls in ISO/IEC 27002:2022, which were restructured into four themes (Organizational, People, Physical, Technological) totalling 93 controls (reduced from 114 in the 2013 edition). The risk management process aligns with ISO 31000."
+    }
+   ]
+  },
+  {
+   "probe_id": "IS17",
+   "query": "Are providers of cloud computing services in scope of NIS2?",
+   "claim": "Article 26 expressly identifies \"cloud computing service providers\" as a category subject to the Directive, assigning jurisdiction to the Member State of their main establishment in the Union (or, if non-EU, requiring designation of a representative) .",
+   "premise_len": 9548,
+   "entailing_chunks": [],
+   "chunks": [
+    {
+     "id": "EU_NIS2_2022_2555::0002::Article_2_Scope",
+     "text": "1. This Directive applies to public or private entities of a type referred to in Annex I or II which qualify as medium-sized enterprises under Article 2 of the Annex to Recommendation 2003/361/EC, or exceed the ceilings for medium-sized enterprises provided for in paragraph 1 of that Article, and which provide their services or carry out their activities within the Union. Article 3(4) of the Annex to that Recommendation shall not apply for the purposes of this Directive. 2. Regardless of their size, this Directive also applies to entities of a type referred to in Annex I or II, where: (a) services are provided by: (i) providers of public electronic communications networks or of publicly available electronic communications services; (ii) trust service providers; (iii) top-level domain name registries and domain name system service providers; (b) the entity is the sole provider in a Member State of a service which is essential for the maintenance of critical societal or economic activities; (c) disruption of the service provided by the entity could have a significant impact on public safety, public security or public health; (d) disruption of the service provided by the entity could "
+    },
+    {
+     "id": "EU_NIS2_2022_2555::0026::Article_26_Jurisdiction_and_territoriality",
+     "text": "1. Entities falling within the scope of this Directive shall be considered to fall under the jurisdiction of the Member State in which they are established, except in the case of: (a) providers of public electronic communications networks or providers of publicly available electronic communications services, which shall be considered to fall under the jurisdiction of the Member State in which they provide their services; (b) DNS service providers, TLD name registries, entities providing domain name registration services, cloud computing service providers, data centre service providers, content delivery network providers, managed service providers, managed security service providers, as well as providers of online marketplaces, of online search engines or of social networking services platforms, which shall be considered to fall under the jurisdiction of the Member State in which they have their main establishment in the Union under paragraph 2; (c) public administration entities, which shall be considered to fall under the jurisdiction of the Member State which established them. 2. For the purposes of this Directive, an entity as referred to in paragraph 1, point (b), shall be cons"
+    },
+    {
+     "id": "ISO_IEC_27001_2022::0001::Summary",
+     "text": "ISO/IEC 27001:2022 specifies the requirements for establishing, implementing, maintaining, and continually improving an Information Security Management System (ISMS). It includes requirements for the assessment and treatment of information security risks tailored to the needs of the organization. The 2022 edition is the third edition and cancels and replaces the second edition (ISO/IEC 27001:2013), which has been technically revised. The structure follows the harmonized high-level structure of ISO management system standards, with mandatory clauses 4 through 10 (context, leadership, planning, support, operation, performance evaluation, and improvement). Annex A is a normative reference to the information security controls in ISO/IEC 27002:2022, which were restructured into four themes (Organizational, People, Physical, Technological) totalling 93 controls (reduced from 114 in the 2013 edition). The risk management process aligns with ISO 31000."
+    }
+   ]
+  },
+  {
+   "probe_id": "IS18",
+   "query": "What management-body obligations does NIS2 introduce?",
+   "claim": "NIS2 imposes three main obligations on management bodies of essential and important entities: (1) they must approve the cybersecurity risk-management measures taken to comply with Article 21 and oversee their implementation; (2) they can be held liable for infringements of Article 21 by the entity, without prejudice to national liability rules for public institutions and officials; and (3) their members must follow training to gain sufficient knowledge and skills to identify risks and assess cybersecurity risk-management practices, and entities are encouraged to offer similar training to employees regularly .",
+   "premise_len": 6955,
+   "entailing_chunks": [
+    "EU_NIS2_2022_2555::0020::Article_20_Governance"
+   ],
+   "chunks": [
+    {
+     "id": "EU_NIS2_2022_2555::0020::Article_20_Governance",
+     "text": "1. Member States shall ensure that the management bodies of essential and important entities approve the cybersecurity risk-management measures taken by those entities in order to comply with Article 21, oversee its implementation and can be held liable for infringements by the entities of that Article. The application of this paragraph shall be without prejudice to national law as regards the liability rules applicable to public institutions, as well as the liability of public servants and elected or appointed officials. 2. Member States shall ensure that the members of the management bodies of essential and important entities are required to follow training, and shall encourage essential and important entities to offer similar training to their employees on a regular basis, in order that they gain sufficient knowledge and skills to enable them to identify risks and assess cybersecurity risk-management practices and their impact on the services provided by the entity."
+    },
+    {
+     "id": "ISO_IEC_27001_2022::0001::Summary",
+     "text": "ISO/IEC 27001:2022 specifies the requirements for establishing, implementing, maintaining, and continually improving an Information Security Management System (ISMS). It includes requirements for the assessment and treatment of information security risks tailored to the needs of the organization. The 2022 edition is the third edition and cancels and replaces the second edition (ISO/IEC 27001:2013), which has been technically revised. The structure follows the harmonized high-level structure of ISO management system standards, with mandatory clauses 4 through 10 (context, leadership, planning, support, operation, performance evaluation, and improvement). Annex A is a normative reference to the information security controls in ISO/IEC 27002:2022, which were restructured into four themes (Organizational, People, Physical, Technological) totalling 93 controls (reduced from 114 in the 2013 edition). The risk management process aligns with ISO 31000."
+    },
+    {
+     "id": "EU_CRA_2024_2847::0041::Article_41_Subsidiaries_of_and_subcontracting_by_notified_bo",
+     "text": "1. Where a notified body subcontracts specific tasks connected with conformity assessment or has recourse to a subsidiary, it shall ensure that the subcontractor or the subsidiary meets the requirements set out in Article 39 and shall inform the notifying authority accordingly. 2. Notified bodies shall take full responsibility for the tasks performed by subcontractors or subsidiaries wherever they are established. 3. Activities may be subcontracted or carried out by a subsidiary only with the agreement of the manufacturer. 4. Notified bodies shall keep at the disposal of the notifying authority the relevant documents concerning the assessment of the qualifications of the subcontractor or the subsidiary and the work carried out by them under this Regulation."
+    },
+    {
+     "id": "EU_AIA_REG_2024_1689::0031::Article_31_Requirements_relating_to_notified_bodies",
+     "text": "1. A notified body shall be established under the national law of a Member State and shall have legal personality. 2. Notified bodies shall satisfy the organisational, quality management, resources and process requirements that are necessary to fulfil their tasks, as well as suitable cybersecurity requirements. 3. The organisational structure, allocation of responsibilities, reporting lines and operation of notified bodies shall ensure confidence in their performance, and in the results of the conformity assessment activities that the notified bodies conduct. 4. Notified bodies shall be independent of the provider of a high-risk AI system in relation to which they perform conformity assessment activities. Notified bodies shall also be independent of any other operator having an economic interest in high-risk AI systems assessed, as well as of any competitors of the provider. This shall not preclude the use of assessed high-risk AI systems that are necessary for the operations of the conformity assessment body, or the use of such high-risk AI systems for personal purposes. 5. Neither a conformity assessment body, its top-level management nor the personnel responsible for carrying ou"
+    }
+   ]
+  },
+  {
+   "probe_id": "IS20",
+   "query": "How long must manufacturers provide security updates for products with digital elements?",
+   "claim": "Additionally, once issued, each security update must remain available for a minimum of 10 years after issuance or for the remainder of the support period, whichever is longer .",
+   "premise_len": 35730,
+   "entailing_chunks": [],
+   "chunks": [
+    {
+     "id": "EU_CRA_2024_2847::0014::Article_14_Reporting_obligations_of_manufacturers",
+     "text": "1. A manufacturer shall notify any actively exploited vulnerability contained in the product with digital elements that it becomes aware of simultaneously to the CSIRT designated as coordinator, in accordance with paragraph 7 of this Article, and to ENISA. The manufacturer shall notify that actively exploited vulnerability via the single reporting platform established pursuant to Article 16. 2. For the purposes of the notification referred to in paragraph 1, the manufacturer shall submit: (a) an early warning notification of an actively exploited vulnerability, without undue delay and in any event within 24 hours of the manufacturer becoming aware of it, indicating, where applicable, the Member States on the territory of which the manufacturer is aware that their product with digital elements has been made available; (b) unless the relevant information has already been provided, a vulnerability notification, without undue delay and in any event within 72 hours of the manufacturer becoming aware of the actively exploited vulnerability, which shall provide general information, as available, about the product with digital elements concerned, the general nature of the exploit and of th"
+    },
+    {
+     "id": "EU_CRA_2024_2847::0072::Annex_I",
+     "text": "ESSENTIAL CYBERSECURITY REQUIREMENTS Part I Cybersecurity requirements relating to the properties of products with digital elements (1) Products with digital elements shall be designed, developed and produced in such a way that they ensure an appropriate level of cybersecurity based on the risks. (2) On the basis of the cybersecurity risk assessment referred to in Article 13(2) and where applicable, products with digital elements shall: (a) be made available on the market without known exploitable vulnerabilities; (b) be made available on the market with a secure by default configuration, unless otherwise agreed between manufacturer and business user in relation to a tailor-made product with digital elements, including the possibility to reset the product to its original state; (c) ensure that vulnerabilities can be addressed through security updates, including, where applicable, through automatic security updates that are installed within an appropriate timeframe enabled as a default setting, with a clear and easy-to-use opt-out mechanism, through the notification of available updates to users, and the option to temporarily postpone them; (d) ensure protection from unauthorised ac"
+    },
+    {
+     "id": "EU_CRA_2024_2847::0020::Article_20_Obligations_of_distributors",
+     "text": "1. When making a product with digital elements available on the market, distributors shall act with due care in relation to the requirements set out in this Regulation. 2. Before making a product with digital elements available on the market, distributors shall verify that: (a) the product with digital elements bears the CE marking; (b) the manufacturer and the importer have complied with the obligations set out in Article 13(15), (16), (18), (19) and (20) and Article 19(4), and have provided all necessary documents to the distributor. 3. Where a distributor considers or has reason to believe, on the basis of information in its possession, that a product with digital elements or the processes put in place by the manufacturer are not in conformity with the essential cybersecurity requirements set out in Annex I, the distributor shall not make the product with digital elements available on the market until that product or the processes put in place by the manufacturer have been brought into conformity with this Regulation. Furthermore, where the product with digital elements poses a significant cybersecurity risk, the distributor shall inform, without undue delay, the manufacturer an"
+    },
+    {
+     "id": "EU_CRA_2024_2847::0013::Article_13_Obligations_of_manufacturers",
+     "text": "1. When placing a product with digital elements on the market, manufacturers shall ensure that it has been designed, developed and produced in accordance with the essential cybersecurity requirements set out in Part I of Annex I. 2. For the purpose of complying with paragraph 1, manufacturers shall undertake an assessment of the cybersecurity risks associated with a product with digital elements and take the outcome of that assessment into account during the planning, design, development, production, delivery and maintenance phases of the product with digital elements with a view to minimising cybersecurity risks, preventing incidents and minimising their impact, including in relation to the health and safety of users. 3. The cybersecurity risk assessment shall be documented and updated as appropriate during a support period to be determined in accordance with paragraph 8 of this Article. That cybersecurity risk assessment shall comprise at least an analysis of cybersecurity risks based on the intended purpose and reasonably foreseeable use, as well as the conditions of use, of the product with digital elements, such as the operational environment or the assets to be protected, tak"
+    },
+    {
+     "id": "EU_CRA_2024_2847::0073::Annex_II",
+     "text": "INFORMATION AND INSTRUCTIONS TO THE USER At minimum, the product with digital elements shall be accompanied by: 1. the name, registered trade name or registered trademark of the manufacturer, and the postal address, the email address or other digital contact as well as, where available, the website at which the manufacturer can be contacted; 2. the single point of contact where information about vulnerabilities of the product with digital elements can be reported and received, and where the manufacturer\u2019s policy on coordinated vulnerability disclosure can be found; 3. name and type and any additional information enabling the unique identification of the product with digital elements; 4. the intended purpose of the product with digital elements, including the security environment provided by the manufacturer, as well as the product\u2019s essential functionalities and information about the security properties; 5. any known or foreseeable circumstance, related to the use of the product with digital elements in accordance with its intended purpose or under conditions of reasonably foreseeable misuse, which may lead to significant cybersecurity risks; 6. where applicable, the internet addre"
+    }
+   ]
+  },
+  {
+   "probe_id": "IS22",
+   "query": "What is the structure of an AI Management System under ISO/IEC 42001:2023?",
+   "claim": "ISO/IEC 42001:2023 follows the harmonized high-level structure common to ISO management system standards.",
+   "premise_len": 4041,
+   "entailing_chunks": [
+    "ISO_IEC_42001_2023::0001::Summary"
+   ],
+   "chunks": [
+    {
+     "id": "ISO_IEC_42001_2023::0001::Summary",
+     "text": "ISO/IEC 42001:2023 specifies requirements and provides guidance for establishing, implementing, maintaining, and continually improving an Artificial Intelligence Management System (AIMS) within an organization. It is designed to be applicable to any organization, regardless of size, type, or sector, that provides or uses products or services utilizing AI systems. The standard adopts the high-level structure common to ISO management system standards, with clauses covering: context of the organization (Clause 4), leadership (Clause 5), planning (Clause 6) including AI risk assessment and AI risk treatment, support (Clause 7), operation (Clause 8) including AI system impact assessment, performance evaluation (Clause 9), and improvement (Clause 10). Annex A provides reference control objectives and controls across categories such as data governance, AI system life cycle, third-party and customer relationships, and the responsible use of AI. The standard is intended to operate alongside other management system standards such as ISO/IEC 27001 for information security and ISO 9001 for quality, and is expected to underpin conformity assessment work referenced by the EU AI Act."
+    },
+    {
+     "id": "ISO_IEC_27001_2022::0001::Summary",
+     "text": "ISO/IEC 27001:2022 specifies the requirements for establishing, implementing, maintaining, and continually improving an Information Security Management System (ISMS). It includes requirements for the assessment and treatment of information security risks tailored to the needs of the organization. The 2022 edition is the third edition and cancels and replaces the second edition (ISO/IEC 27001:2013), which has been technically revised. The structure follows the harmonized high-level structure of ISO management system standards, with mandatory clauses 4 through 10 (context, leadership, planning, support, operation, performance evaluation, and improvement). Annex A is a normative reference to the information security controls in ISO/IEC 27002:2022, which were restructured into four themes (Organizational, People, Physical, Technological) totalling 93 controls (reduced from 114 in the 2013 edition). The risk management process aligns with ISO 31000."
+    },
+    {
+     "id": "EU_AIA_REG_2024_1689::0109::Article_109_Amendment_to_Regulation_(EU)_2019_2144",
+     "text": "In Article 11 of Regulation (EU) 2019/2144, the following paragraph is added: \u20183. When adopting the implementing acts pursuant to paragraph 2, concerning artificial intelligence systems which are safety components within the meaning of Regulation (EU) 2024/1689 of the European Parliament and of the Council ( * ) , the requirements set out in Chapter III, Section 2, of that Regulation shall be taken into account."
+    },
+    {
+     "id": "EU_AIA_REG_2024_1689::0111::Article_111_AI_systems_already_placed_on_the_market_or_put_i",
+     "text": "1. Without prejudice to the application of Article 5 as referred to in Article 113(3), point (a), AI systems which are components of the large-scale IT systems established by the legal acts listed in Annex X that have been placed on the market or put into service before 2 August 2027 shall be brought into compliance with this Regulation by 31 December 2030. The requirements laid down in this Regulation shall be taken into account in the evaluation of each large-scale IT system established by the legal acts listed in Annex X to be undertaken as provided for in those legal acts and where those legal acts are replaced or amended. 2. Without prejudice to the application of Article 5 as referred to in Article 113(3), point (a), this Regulation shall apply to operators of high-risk AI systems, other than the systems referred to in paragraph 1 of this Article, that have been placed on the market or put into service before 2 August 2026, only if, as from that date, those systems are subject to significant changes in their designs. In any case, the providers and deployers of high-risk AI systems intended to be used by public authorities shall take the necessary steps to comply with the requ"
+    }
+   ]
+  },
+  {
+   "probe_id": "IS22",
+   "query": "What is the structure of an AI Management System under ISO/IEC 42001:2023?",
+   "claim": "It comprises clauses on context of the organization (Clause 4), leadership (Clause 5), planning (Clause 6) including AI risk assessment and AI risk treatment, support (Clause 7), operation (Clause 8) including AI system impact assessment, performance evaluation (Clause 9), and improvement (Clause 10) .",
+   "premise_len": 4041,
+   "entailing_chunks": [],
+   "chunks": [
+    {
+     "id": "ISO_IEC_42001_2023::0001::Summary",
+     "text": "ISO/IEC 42001:2023 specifies requirements and provides guidance for establishing, implementing, maintaining, and continually improving an Artificial Intelligence Management System (AIMS) within an organization. It is designed to be applicable to any organization, regardless of size, type, or sector, that provides or uses products or services utilizing AI systems. The standard adopts the high-level structure common to ISO management system standards, with clauses covering: context of the organization (Clause 4), leadership (Clause 5), planning (Clause 6) including AI risk assessment and AI risk treatment, support (Clause 7), operation (Clause 8) including AI system impact assessment, performance evaluation (Clause 9), and improvement (Clause 10). Annex A provides reference control objectives and controls across categories such as data governance, AI system life cycle, third-party and customer relationships, and the responsible use of AI. The standard is intended to operate alongside other management system standards such as ISO/IEC 27001 for information security and ISO 9001 for quality, and is expected to underpin conformity assessment work referenced by the EU AI Act."
+    },
+    {
+     "id": "ISO_IEC_27001_2022::0001::Summary",
+     "text": "ISO/IEC 27001:2022 specifies the requirements for establishing, implementing, maintaining, and continually improving an Information Security Management System (ISMS). It includes requirements for the assessment and treatment of information security risks tailored to the needs of the organization. The 2022 edition is the third edition and cancels and replaces the second edition (ISO/IEC 27001:2013), which has been technically revised. The structure follows the harmonized high-level structure of ISO management system standards, with mandatory clauses 4 through 10 (context, leadership, planning, support, operation, performance evaluation, and improvement). Annex A is a normative reference to the information security controls in ISO/IEC 27002:2022, which were restructured into four themes (Organizational, People, Physical, Technological) totalling 93 controls (reduced from 114 in the 2013 edition). The risk management process aligns with ISO 31000."
+    },
+    {
+     "id": "EU_AIA_REG_2024_1689::0109::Article_109_Amendment_to_Regulation_(EU)_2019_2144",
+     "text": "In Article 11 of Regulation (EU) 2019/2144, the following paragraph is added: \u20183. When adopting the implementing acts pursuant to paragraph 2, concerning artificial intelligence systems which are safety components within the meaning of Regulation (EU) 2024/1689 of the European Parliament and of the Council ( * ) , the requirements set out in Chapter III, Section 2, of that Regulation shall be taken into account."
+    },
+    {
+     "id": "EU_AIA_REG_2024_1689::0111::Article_111_AI_systems_already_placed_on_the_market_or_put_i",
+     "text": "1. Without prejudice to the application of Article 5 as referred to in Article 113(3), point (a), AI systems which are components of the large-scale IT systems established by the legal acts listed in Annex X that have been placed on the market or put into service before 2 August 2027 shall be brought into compliance with this Regulation by 31 December 2030. The requirements laid down in this Regulation shall be taken into account in the evaluation of each large-scale IT system established by the legal acts listed in Annex X to be undertaken as provided for in those legal acts and where those legal acts are replaced or amended. 2. Without prejudice to the application of Article 5 as referred to in Article 113(3), point (a), this Regulation shall apply to operators of high-risk AI systems, other than the systems referred to in paragraph 1 of this Article, that have been placed on the market or put into service before 2 August 2026, only if, as from that date, those systems are subject to significant changes in their designs. In any case, the providers and deployers of high-risk AI systems intended to be used by public authorities shall take the necessary steps to comply with the requ"
+    }
+   ]
+  },
+  {
+   "probe_id": "IS21",
+   "query": "What conformity assessment routes does the Cyber Resilience Act provide for important products with digital elements?",
+   "claim": "The procedural details for modules B, C and H are set out in Annex VIII Parts II\u2013IV .",
+   "premise_len": 47215,
+   "entailing_chunks": [],
+   "chunks": [
+    {
+     "id": "EU_CRA_2024_2847::0007::Article_7_Important_products_with_digital_elements",
+     "text": "1. Products with digital elements which have the core functionality of a product category set out in Annex III shall be considered to be important products with digital elements and shall be subject to the conformity assessment procedures referred to in Article 32(2) and (3). The integration of a product with digital elements which has the core functionality of a product category set out in Annex III shall not in itself render the product in which it is integrated subject to the conformity assessment procedures referred to in Article 32(2) and (3). 2. The categories of products with digital elements referred to in paragraph 1 of this Article, divided into classes I and II as set out in Annex III, meet at least one of the following criteria: (a) the product with digital elements primarily performs functions critical to the cybersecurity of other products, networks or services, including securing authentication and access, intrusion prevention and detection, end-point security or network protection; (b) the product with digital elements performs a function which carries a significant risk of adverse effects in terms of its intensity and ability to disrupt, control or cause damage to "
+    },
+    {
+     "id": "EU_CRA_2024_2847::0012::Article_12_High-risk_AI_systems",
+     "text": "1. Without prejudice to the requirements relating to accuracy and robustness set out in Article 15 of Regulation (EU) 2024/1689, products with digital elements which fall within the scope of this Regulation and which are classified as high-risk AI systems pursuant to Article 6 of that Regulation shall be deemed to comply with the cybersecurity requirements set out in Article 15 of that Regulation where: (a) those products fulfil the essential cybersecurity requirements set out in Part I of Annex I; (b) the processes put in place by the manufacturer comply with the essential cybersecurity requirements set out in Part II of Annex I; and (c) the achievement of the level of cybersecurity protection required under Article 15 of Regulation (EU) 2024/1689 is demonstrated in the EU declaration of conformity issued under this Regulation. 2. For the products with digital elements and cybersecurity requirements referred to in paragraph 1 of this Article, the relevant conformity assessment procedure provided for in Article 43 of Regulation (EU) 2024/1689 shall apply. For the purposes of that assessment, notified bodies which are competent to control the conformity of the high-risk AI systems u"
+    },
+    {
+     "id": "EU_CRA_2024_2847::0032::Article_32_Conformity_assessment_procedures_for_products_wit",
+     "text": "1. The manufacturer shall perform a conformity assessment of the product with digital elements and the processes put in place by the manufacturer to determine whether the essential cybersecurity requirements set out in Annex I are met. The manufacturer shall demonstrate conformity with the essential cybersecurity requirements by using any of the following procedures: (a) the internal control procedure (based on module A) set out in Annex VIII; (b) the EU-type examination procedure (based on module B) set out in Annex VIII followed by conformity to EU-type based on internal production control (based on module C) set out in Annex VIII; (c) a conformity assessment based on full quality assurance (based on module H) set out in Annex VIII; or (d) where available and applicable, a European cybersecurity certification scheme pursuant to Article 27(9). 2. Where, in assessing the compliance of an important product with digital elements that falls under class I as set out in Annex III and the processes put in place by its manufacturer with the essential cybersecurity requirements set out in Annex I, the manufacturer has not applied or has applied only in part harmonised standards, common spe"
+    },
+    {
+     "id": "EU_CRA_2024_2847::0013::Article_13_Obligations_of_manufacturers",
+     "text": "1. When placing a product with digital elements on the market, manufacturers shall ensure that it has been designed, developed and produced in accordance with the essential cybersecurity requirements set out in Part I of Annex I. 2. For the purpose of complying with paragraph 1, manufacturers shall undertake an assessment of the cybersecurity risks associated with a product with digital elements and take the outcome of that assessment into account during the planning, design, development, production, delivery and maintenance phases of the product with digital elements with a view to minimising cybersecurity risks, preventing incidents and minimising their impact, including in relation to the health and safety of users. 3. The cybersecurity risk assessment shall be documented and updated as appropriate during a support period to be determined in accordance with paragraph 8 of this Article. That cybersecurity risk assessment shall comprise at least an analysis of cybersecurity risks based on the intended purpose and reasonably foreseeable use, as well as the conditions of use, of the product with digital elements, such as the operational environment or the assets to be protected, tak"
+    },
+    {
+     "id": "EU_CRA_2024_2847::0079::Annex_VIII",
+     "text": "CONFORMITY ASSESSMENT PROCEDURES Part I Conformity assessment procedure based on internal control (based on module A) 1. Internal control is the conformity assessment procedure whereby the manufacturer fulfils the obligations set out in points 2, 3 and 4 of this Part, and ensures and declares on its sole responsibility that the products with digital elements satisfy all the essential cybersecurity requirements set out in Part I of Annex I and the manufacturer meets the essential cybersecurity requirements set out in Part II of Annex I. 2. The manufacturer shall draw up the technical documentation described in Annex VII. 3. Design, development, production and vulnerability handling of products with digital elements The manufacturer shall take all measures necessary so that the design, development, production and vulnerability handling processes and their monitoring ensure compliance of the manufactured or developed products with digital elements and of the processes put in place by the manufacturer with the essential cybersecurity requirements set out in Parts I and II of Annex I. 4. Conformity marking and declaration of conformity 4.1. The manufacturer shall affix the CE marking to"
+    }
+   ]
+  },
+  {
+   "probe_id": "ST31",
+   "query": "What is the structure of an Information Security Management System under ISO/IEC 27001?",
+   "claim": "Annex A is a normative reference to the controls in ISO/IEC 27002:2022, restructured into four themes \u2014 Organizational, People, Physical, and Technological \u2014 comprising 93 controls (reduced from 114 in the 2013 edition) .",
+   "premise_len": 10591,
+   "entailing_chunks": [],
+   "chunks": [
+    {
+     "id": "ISO_IEC_27001_2022::0001::Summary",
+     "text": "ISO/IEC 27001:2022 specifies the requirements for establishing, implementing, maintaining, and continually improving an Information Security Management System (ISMS). It includes requirements for the assessment and treatment of information security risks tailored to the needs of the organization. The 2022 edition is the third edition and cancels and replaces the second edition (ISO/IEC 27001:2013), which has been technically revised. The structure follows the harmonized high-level structure of ISO management system standards, with mandatory clauses 4 through 10 (context, leadership, planning, support, operation, performance evaluation, and improvement). Annex A is a normative reference to the information security controls in ISO/IEC 27002:2022, which were restructured into four themes (Organizational, People, Physical, Technological) totalling 93 controls (reduced from 114 in the 2013 edition). The risk management process aligns with ISO 31000."
+    },
+    {
+     "id": "ISO_IEC_42001_2023::0001::Summary",
+     "text": "ISO/IEC 42001:2023 specifies requirements and provides guidance for establishing, implementing, maintaining, and continually improving an Artificial Intelligence Management System (AIMS) within an organization. It is designed to be applicable to any organization, regardless of size, type, or sector, that provides or uses products or services utilizing AI systems. The standard adopts the high-level structure common to ISO management system standards, with clauses covering: context of the organization (Clause 4), leadership (Clause 5), planning (Clause 6) including AI risk assessment and AI risk treatment, support (Clause 7), operation (Clause 8) including AI system impact assessment, performance evaluation (Clause 9), and improvement (Clause 10). Annex A provides reference control objectives and controls across categories such as data governance, AI system life cycle, third-party and customer relationships, and the responsible use of AI. The standard is intended to operate alongside other management system standards such as ISO/IEC 27001 for information security and ISO 9001 for quality, and is expected to underpin conformity assessment work referenced by the EU AI Act."
+    },
+    {
+     "id": "EU_NIS2_2022_2555::0021::Article_21_Cybersecurity_risk-management_measures",
+     "text": "1. Member States shall ensure that essential and important entities take appropriate and proportionate technical, operational and organisational measures to manage the risks posed to the security of network and information systems which those entities use for their operations or for the provision of their services, and to prevent or minimise the impact of incidents on recipients of their services and on other services. Taking into account the state-of-the-art and, where applicable, relevant European and international standards, as well as the cost of implementation, the measures referred to in the first subparagraph shall ensure a level of security of network and information systems appropriate to the risks posed. When assessing the proportionality of those measures, due account shall be taken of the degree of the entity\u2019s exposure to risks, the entity\u2019s size and the likelihood of occurrence of incidents and their severity, including their societal and economic impact. 2. The measures referred to in paragraph 1 shall be based on an all-hazards approach that aims to protect network and information systems and the physical environment of those systems from incidents, and shall includ"
+    },
+    {
+     "id": "EU_CRA_2024_2847::0032::Article_32_Conformity_assessment_procedures_for_products_wit",
+     "text": "1. The manufacturer shall perform a conformity assessment of the product with digital elements and the processes put in place by the manufacturer to determine whether the essential cybersecurity requirements set out in Annex I are met. The manufacturer shall demonstrate conformity with the essential cybersecurity requirements by using any of the following procedures: (a) the internal control procedure (based on module A) set out in Annex VIII; (b) the EU-type examination procedure (based on module B) set out in Annex VIII followed by conformity to EU-type based on internal production control (based on module C) set out in Annex VIII; (c) a conformity assessment based on full quality assurance (based on module H) set out in Annex VIII; or (d) where available and applicable, a European cybersecurity certification scheme pursuant to Article 27(9). 2. Where, in assessing the compliance of an important product with digital elements that falls under class I as set out in Annex III and the processes put in place by its manufacturer with the essential cybersecurity requirements set out in Annex I, the manufacturer has not applied or has applied only in part harmonised standards, common spe"
+    }
+   ]
+  }
+ ]
+}
